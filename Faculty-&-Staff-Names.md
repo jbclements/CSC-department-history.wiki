@@ -27,7 +27,7 @@
 * Sham S. Luthra, (1972-1999), Csc, Ph.D., University of Minnesota.
 * Robert G. Babb, (1974-xxxx), Csc, Ph.D., University of New Mexico.
 * Jay S. Bayne, (1973-xxxx), Csc, Ph.D., U.C.S.B.
-* James Beug, (1973), Csc, Ph.D., Ohio State University.
+* James Beug, (1973-2004), Csc, Ph.D., Ohio State University.
 * Joseph Grimes, (1973), Csc, Ph.D., Iowa State University.
 * Roy B. Hollstien, (1973-1987), Csc, Ph.D., University of Michigan.
 
@@ -59,57 +59,58 @@ Northridge.
 ##1984-1990 New Faculty in Csc
 
 
-* Laurian M. Chirica, (1984), Ph.D., UCLA.
-* Timothy J. Kearns, (1985), Csc, Ph.D., University of Notre Dame.
+* Laurian M. Chirica, (1984-2009?), Ph.D., UCLA.
+* Timothy J. Kearns, (1985-), Csc, Ph.D., University of Notre Dame.
 * Maureen C. Mellon, (1985), Csc, M.S., Drexel University.
-* Leonard D. Myers, (1984), Csc, Ph.D., University of Kansas.
+* Leonard D. Myers, (1984-2009?), Csc, Ph.D., University of Kansas.
 * John B. Connely, (1970-2000), Csc, Ph.D, USC. Transfer from Education.
-* Clinton A. Staley, (1988), Csc, Ph.D, UCSB.
-* Daniel Stearns, (1986), Csc, M.S., California Polytechnic State University.
-* Lois Brady, (1988), Ph.D., University of Wisconsin.
+* Clinton A. Staley, (1988-), Csc, Ph.D, UCSB.
+* Daniel Stearns, (1986-2010?), Csc, M.S., California Polytechnic State University.
+* Lois Brady, (1988-2004), Ph.D., University of Wisconsin.
 * James Etheredge, (1988-1991), Ph.D., Southwestern Louisiana.
 * S. Ron Oliver, (1988-1997), Ph.D., Colorado State University.
 * Roger Camp (1984-1993), Csc, Ph.D., Iowa State University. Transfer
 from Electrical Engineering.
-* W. Chris Buckalew, (1990), Ph.D., University of Texas. 
+* W. Chris Buckalew, (1990-), Ph.D., University of Texas. 
 
 
 ##1991-1995 New Faculty in Csc
 
 
-* Gene Fisher, (1991), Csc, Ph.D., UC Irvine.
-* Lewis Hitchner, (1991), Csc, Ph.D., University of Utah.
-* Mei-ling Liu, (1994), Csc, Ph.D., UCSB.
+* Gene Fisher, (1991-), Csc, Ph.D., UC Irvine.
+* Lewis Hitchner, (1991-2007), Csc, Ph.D., University of Utah.
+* Mei-ling Liu, (1994-), Csc, Ph.D., UCSB.
 * Chris Scheiman, (1994-2000), Csc, Ph.D., UCSB.
-* Emilia E. Villareal, (1994), Csc, Ph.D., University of Texas.
+* Emilia E. Villareal, (1994-2003?), Csc, Ph.D., University of Texas.
 
 
 ##1996-2002 New Faculty in Csc
 
 
-* Erika Rogers, (1998), Ph.D. Georgia Institute of Technology.
-* Sigurd Meldal, (1998), Dr. Scient., University of Oslo, Norway.
-* Franz J. Kurfess, (2000), Ph.D. Technical University of Munich.
-* Phil Nico, (2000), Ph.D., U.C. Davis.
-* Hasmik G. Paulson, (2000), Ph.D., Yerevan State University, Armenia,
+* Sigurd Meldal, (1997-2001), Dr. Scient., University of Oslo, Norway.
+* Erika Rogers, (1998-2004), Ph.D. Georgia Institute of Technology.
+* Franz J. Kurfess, (2000-), Ph.D. Technical University of Munich.
+* Phil Nico, (2000-), Ph.D., U.C. Davis.
+* Hasmik Gharibyan, (2000-), Ph.D., Yerevan State University, Armenia,
 USSR.
-* Hugh Smith, (2000), Ph.D., Michigan State University.
-* Clark Turner, (2000), J.D., University of Maine School of Law; Ph.D.,
+* Hugh Smith, (2000-), Ph.D., Michigan State University.
+* Clark Turner, (2000-), J.D., University of Maine School of Law; Ph.D.,
 U. C. Irvine.
 
 ##2003-2012 New Faculty in Csc
 
 * Diana Franklin, (2002-2007), Ph.D., UC Davis
-* Michael Haungs, (2002), Ph.D., UC Davis
-* Aaron Keen, (2002), Ph.D., UC Davis
-* John Seng, (2003), Ph.D., UC Davis
-* Zoe Wood, (2003), Ph.D., Caltech
-* John Clements, (2005), Ph.D., Northeastern
-* David Janzen, 
-* Alex Dekhtyar, 
-* Chris Clark, 
-* Chris Lupo, 
-* Foaad Khosmood, (2011)
+* Michael Haungs, (2002-), Ph.D., UC Davis
+* Aaron Keen, (2002-), Ph.D., UC Davis
+* John Seng, (2003-), Ph.D., UC Davis
+* Zoe Wood, (2003-), Ph.D., Caltech
+* John Clements, (2005-), Ph.D., Northeastern
+* David Janzen, (2006-), Ph.D., University of Kansas
+* Alex Dekhtyar, (2007-), Ph.D, University of Maryland, College Park
+* Chris Clark, (2007-2012), Ph.D., Stanford
+* John Bellardo, (2007-), Ph.D., UC San Diego
+* Chris Lupo, (2008-), Ph.D., UC Davis
+* Foaad Khosmood, (2011-), Ph.D., UC Santa Cruz
 
 
 ##Lecturers

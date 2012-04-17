@@ -19,14 +19,14 @@ and on to wireless communication networks; from telnet and anonymous
 ftp, to Archie, to point and click browsers, to hypertext languages
 and the World Wide Web. 
 
-Programming starts out with a small ``formula like language,''
+Programming starts out with a small "formula-like language,"
 called Fortran, moves to PL/I, to Pascal, to Modula-2, to Ada, to
-C/C++, to Java; from no ``goto''s, to modular programming, to
+C/C++, to Java; from no "goto"s, to modular programming, to
 object oriented programming, to distributed programming.
 
 What an exciting time period to be in this field. Rarely has any discipline
-had such dramatic changes. What a challenge for a faculty to ``teach
-students in the discipline of computer science.''
+had such dramatic changes. What a challenge for a faculty to "teach
+students in the discipline of computer science."
 
 Like mathematicians, we use formal languages to denote ideas (specifically
 algorithms). Like engineers, we design and create programs, assembling

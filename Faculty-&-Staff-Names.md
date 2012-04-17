@@ -1,0 +1,155 @@
+##1969: Faculty in the New Department
+
+* William O. Buschman (1956-1980), Csc, Ed.D., Oregon State University.
+* James T. Culbertson (1953-1977), Philosophy, Ph.D., Yale.
+* Robert H. Dourson (1967-1987), Csc, M.S. Cal Tech.
+* Kenneth F. Fuller (1960-xxxx), Statistics, Ph.D., Columbia University.
+* Curtis F. Gerald (1964-1980), Csc, Ph.D., M.I.T.
+* Reino Hannula (1962-1981), Csc, M.S., UCLA.
+* Elmo A. Keller ( 1963-2000), Csc, Ph.D., Iowa State University.
+* Y. Leon Maksoudian, (1963-1994), Statistics, Ph.D., U. of Minnesota.
+* John Groves, (1968), Statistics, Ph.D., Kansas State University.
+* Daniel F. Stubbs, (1963-1997), Csc, Ph.D., Rensselaer Polytechnic.
+* Sing-Chow Wu, (1969-1999), Statistics, Ph.D., Colorado State University.
+* Arthur Bethel, (1968-1970), Philosophy, M.A., U.C.S.B.
+* Neil W. Webre, (1969 -1993), Csc, A.M. Harvard University.
+
+##1970-1975 New Faculty in Csc/Statistics
+
+* Emile E. Attala, (1970-1997), Csc, Ph.D., U.C.S.B.
+* Bernard Evans, (1970-xxxx), Csc, Ph.D., Purdue University.
+* John Y. S. Hsu, (1970-2002), Csc, Ph.D., U.C. Berkeley.
+* John M. Rogers, (1970), Statistics, Ph.D., V.P.I.
+* James P. Bohle, (1971-1973), Csc, M.S., University of Oregon.
+* Charles J. Welty, (1971-1973), Csc, M.S., U.C. Berkeley.
+* Corine A. Bickley, (1972-1974), Csc, M.S., Washington State University.
+* James C. Daly, (1972), Statistics, Ph.D., Oregon State University.
+* Sham S. Luthra, (1972-1999), Csc, Ph.D., University of Minnesota.
+* Robert G. Babb, (1974-xxxx), Csc, Ph.D., University of New Mexico.
+* Jay S. Bayne, (1973-xxxx), Csc, Ph.D., U.C.S.B.
+* James Beug, (1973-2004), Csc, Ph.D., Ohio State University.
+* Joseph Grimes, (1973), Csc, Ph.D., Iowa State University.
+* Roy B. Hollstien, (1973-1987), Csc, Ph.D., University of Michigan.
+
+##1976-1980 New Faculty in Csc/Statistics
+
+
+* Jay L. Devore, (1978), Statistics, Ph.D., Stanford University.
+* Robert K. Smidt, (1978), Statistics, Ph.D., University of Wyoming.
+* Patrick O. Wheatley, (1970-1998), Csc, Ph.D., University of Houston,
+transfer from Mathematics.
+
+
+##1981-1985 New Faculty in Csc/Statistics
+
+
+* Ray E. Boche, (1969-1999), Csc, Ph.D., Texas Tech University, former
+Director of Computer Center.
+* Thomas Foley, (1979-1983), Csc, Ph.D., Arizona State University.
+* Roxy Peck, (1979), Statistics, Ph.D., University of California Riverside.
+* Joseph Sharp, (1980-xxxx), Csc, Ph.D., U.C. Berkeley.
+* Charles H. Dana, (1982-2001), Csc, Ph.D., UCSB.
+* Zane C. Motteler, (1982-1993), Csc, Ph.D., Stanford University.
+* Cornel K. Pokorny, (1983), Csc, Ph.D., Texas Tech. University.
+* Kent Smith, (1981), Statistics, Ph.D., UC Riveside.
+* Linda Stanbery, (1983), Statistics, M.S., California State University
+Northridge.
+
+
+##1984-1990 New Faculty in Csc
+
+
+* Laurian M. Chirica, (1984-2009?), Ph.D., UCLA.
+* Timothy J. Kearns, (1985-), Csc, Ph.D., University of Notre Dame.
+* Maureen C. Mellon, (1985-?), Csc, M.S., Drexel University.
+* Leonard D. Myers, (1984-2009?), Csc, Ph.D., University of Kansas.
+* John B. Connely, (1970-2000), Csc, Ph.D, USC. Transfer from Education.
+* Clinton A. Staley, (1988-), Csc, Ph.D, UCSB.
+* Daniel Stearns, (1986-2010?), Csc, M.S., California Polytechnic State University.
+* Lois Brady, (1988-2004), Ph.D., University of Wisconsin.
+* James Etheredge, (1988-1991), Ph.D., Southwestern Louisiana.
+* S. Ron Oliver, (1988-1997), Ph.D., Colorado State University.
+* Roger Camp (1984-1993), Csc, Ph.D., Iowa State University. Transfer
+from Electrical Engineering.
+* W. Chris Buckalew, (1990-), Ph.D., University of Texas. 
+
+
+##1991-1995 New Faculty in Csc
+
+
+* Gene Fisher, (1991-), Csc, Ph.D., UC Irvine.
+* Lewis Hitchner, (1991-2007), Csc, Ph.D., University of Utah.
+* Mei-ling Liu, (1994-), Csc, Ph.D., UCSB.
+* Chris Scheiman, (1994-2000), Csc, Ph.D., UCSB.
+* Emilia E. Villareal, (1994-2003?), Csc, Ph.D., University of Texas.
+
+
+##1996-2002 New Faculty in Csc
+
+
+* Sigurd Meldal, (1997-2001), Dr. Scient., University of Oslo, Norway.
+* Erika Rogers, (1998-2004), Ph.D. Georgia Institute of Technology.
+* Franz J. Kurfess, (2000-), Ph.D. Technical University of Munich.
+* Phil Nico, (2000-), Ph.D., U.C. Davis.
+* Hasmik Gharibyan, (2000-), Ph.D., Yerevan State University, Armenia,
+USSR.
+* Hugh Smith, (2000-), Ph.D., Michigan State University.
+* Clark Turner, (2000-), J.D., University of Maine School of Law; Ph.D.,
+U. C. Irvine.
+
+##2003-2012 New Faculty in Csc
+
+* Diana Franklin, (2002-2007), Ph.D., UC Davis
+* Michael Haungs, (2002-), Ph.D., UC Davis
+* Aaron Keen, (2002-), Ph.D., UC Davis
+* John Seng, (2003-), Ph.D., UC Davis
+* Zoe Wood, (2003-), Ph.D., Caltech
+* John Clements, (2005-), Ph.D., Northeastern
+* David Janzen, (2006-), Ph.D., University of Kansas
+* Alex Dekhtyar, (2007-), Ph.D, University of Maryland, College Park
+* Chris Clark, (2007-2012), Ph.D., Stanford
+* John Bellardo, (2007-), Ph.D., UC San Diego
+* Chris Lupo, (2008-), Ph.D., UC Davis
+* Foaad Khosmood, (2011-), Ph.D., UC Santa Cruz
+
+
+##Lecturers
+
+
+* Dennis Butler
+* John Dalbey
+* Pasha Rostov
+* Bob Schuermann
+* Nancy J. Parham
+* Mel Phillips
+* Robert Ross
+* Arthur Rowland
+* Carol Scheftic
+
+
+##Csc Department Staff
+
+
+* Lynda A. Alamo, office staff.
+* Jana Favalova, office staff.
+* Haley Landis, office staff
+* Ellen M. Stier, Administrative Analyst.
+* Diane H. Goldman, office staff.
+* Janice Zoradi, office staff.
+* Cindy Bitto, Administrative Analyst.
+* Christy Zolla, Department Coordinator
+
+
+###CSL Staff
+
+
+* Ralph Nicovich, (1978-1983), CSL Manager.
+* Donald E. Erickson, (1987), CSL Manager.
+* Alan Bell
+* Gilbert Keas
+* Haley Landis
+* Neal Pollack
+* Gerhard Vanderloop
+* Byron Smith
+* Jerry Derby
+* Tom Cubanski

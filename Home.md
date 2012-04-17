@@ -15,25 +15,27 @@ to provide technological leadership to the university community.
 ##Introduction
 
 The history of the Cal Poly Computer Science Department starts with
-large mainframes and card input, goes to timesharing and Unix, and
-then makes its way to small personal computers more powerful than
+large mainframes and card input, goes to timesharing and Unix, to 
+small personal computers,
+and thence to mobile devices more powerful than
 the original mainframes. It moves from isolated machines, to 300 baud
 modem connection, to 56K telephone communication, to megabit networks,
-and on to wireless communication networks; from telnet and anonymous
+and on toward gigabit wireless communication networks; from telnet and anonymous
 ftp, to Archie, to point and click browsers, to hypertext languages
 and the World Wide Web. 
 
 Programming starts out with a small "formula-like language,"
 called Fortran, moves to PL/I, to Pascal, to Modula-2, to Ada, to
-C/C++, to Java; from no "goto"s, to modular programming, to
-object oriented programming, to distributed programming.
+C/C++, to Java, and Racket; from no "goto"s, to modular programming, to
+object oriented programming, to distributed programming. Yeah, okay, I edited 
+that paragraph.
 
 What an exciting time period to be in this field. Rarely has any discipline
 had such dramatic changes. What a challenge for a faculty to "teach
 students in the discipline of computer science."
 
-Like mathematicians, we use formal languages to denote ideas (specifically
-algorithms). Like engineers, we design and create programs, assembling
+Like mathematicians, we use formal languages to denote ideas.
+ Like engineers, we design and create programs, assembling
 components into systems and evaluating trade-offs among alternatives.
 Like scientists, we analyze and study the behavior of complex systems.
 The technology development underlying our profession has only one

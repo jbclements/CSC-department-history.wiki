@@ -99,12 +99,12 @@ U. C. Irvine.
 
 ##2003-2012 New Faculty in Csc
 
-* Diana Franklin, 
-* Michael Haungs, 
-* Aaron Keen, 
-* John Seng, 
-* Zoe Wood, 
-* John Clements, 
+* Diana Franklin, (2002-2007), Ph.D., UC Davis
+* Michael Haungs, (2002), Ph.D., UC Davis
+* Aaron Keen, (2002), Ph.D., UC Davis
+* John Seng, (2003), Ph.D., UC Davis
+* Zoe Wood, (2003), Ph.D., Caltech
+* John Clements, (2005), Ph.D., Northeastern
 * David Janzen, 
 * Alex Dekhtyar, 
 * Chris Clark, 

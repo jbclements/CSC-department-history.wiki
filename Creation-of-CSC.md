@@ -1,5 +1,5 @@
-Creation of the Computer Science Department
-===========================================
+1969-1972 Creation of the Computer Science Department
+=====================================================
 
 General Computer Developments
 -----------------------------

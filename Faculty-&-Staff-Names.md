@@ -49,7 +49,7 @@ Director of Computer Center.
 * Roxy Peck, (1979), Statistics, Ph.D., University of California Riverside.
 * Joseph Sharp, (1980-xxxx), Csc, Ph.D., U.C. Berkeley.
 * Charles H. Dana, (1982-2001), Csc, Ph.D., UCSB.
-* Zane C. Motteler, ( 1982-1993), Csc, Ph.D., Stanford University.
+* Zane C. Motteler, (1982-1993), Csc, Ph.D., Stanford University.
 * Cornel K. Pokorny, (1983), Csc, Ph.D., Texas Tech. University.
 * Kent Smith, (1981), Statistics, Ph.D., UC Riveside.
 * Linda Stanbery, (1983), Statistics, M.S., California State University
@@ -61,7 +61,7 @@ Northridge.
 
 * Laurian M. Chirica, (1984-2009?), Ph.D., UCLA.
 * Timothy J. Kearns, (1985-), Csc, Ph.D., University of Notre Dame.
-* Maureen C. Mellon, (1985), Csc, M.S., Drexel University.
+* Maureen C. Mellon, (1985-?), Csc, M.S., Drexel University.
 * Leonard D. Myers, (1984-2009?), Csc, Ph.D., University of Kansas.
 * John B. Connely, (1970-2000), Csc, Ph.D, USC. Transfer from Education.
 * Clinton A. Staley, (1988-), Csc, Ph.D, UCSB.
@@ -136,6 +136,8 @@ U. C. Irvine.
 * Ellen M. Stier, Administrative Analyst.
 * Diane H. Goldman, office staff.
 * Janice Zoradi, office staff.
+* Cindy Bitto, Administrative Analyst.
+* Christy Zolla, Department Coordinator
 
 
 ###CSL Staff

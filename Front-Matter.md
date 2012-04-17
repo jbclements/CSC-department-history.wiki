@@ -8,7 +8,7 @@ development that allows them to remain current in their fields and
 to provide technological leadership to the university community.
 
 
-#Introduction
+##Introduction
 
 The history of the Cal Poly Computer Science Department starts with
 large mainframes and card input, goes to timesharing and Unix, and

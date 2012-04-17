@@ -1,13 +1,13 @@
-1969-1972 Creation of the Computer Science Department
-=====================================================
+1969-1972 Curtis F. Gerald
+==========================
 
 General Computer Developments
 -----------------------------
 
-We lay a brief framework of computer developments so the reader
+We lay out a brief framework of computer developments so the reader
 understands the environment in which the creation of the computer
-science department started. Keep in mind there is a delay after the
-development of technology until it spreads to academic and common usage.
+science department started. Keep in mind there is a delay between the
+development of technology and its spread to academic and common usage.
 What follows is a short summary of early, salient technological
 breakthroughs in computer science. Dear reader, enjoy this stroll back
 through computer history.
@@ -76,7 +76,7 @@ Institute for Advanced Studies.[^3]
 
 The history of the Cal Poly Computer Science Department, time wise,
 spans much of the dynamic development of computing technology of the
-last part of the 20 th century. Fortran, IBM, System 360, BASIC, Digital
+last part of the 20th century. Fortran, IBM, System 360, BASIC, Digital
 Equipment Corp., PDP-11 minicomputers, Hewlett-Packard, APPLE,
 Microsoft, UNIX, C, event driven programming, C++, Java, Cisco, together
 with the Internet all play a large part in this history.
@@ -172,7 +172,7 @@ October 5, 1969, written by Dean Clyde Fisher.
 > Dr. Curtis F. Gerald who heads up the new Computer Science Department
 > has been a member of the Cal Poly Mathematics Department faculty since
 > 1964.[^5] Gerald earned a B.S. degree at Iowa State University in
-> 1936; M.S. degree at the University of Cincinnatti in 1938 and his
+> 1936; M.S. degree at the University of Cincinnati in 1938 and his
 > doctorate from MIT in 1941. He has engaged in research for the
 > Universal Oil Products Co., and the El Paso Natural gas company and
 > has taught at the University of Washington.

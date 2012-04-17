@@ -97,6 +97,20 @@ USSR.
 * Clark Turner, (2000), J.D., University of Maine School of Law; Ph.D.,
 U. C. Irvine.
 
+##2003-2012 New Faculty in Csc
+
+* Diana Franklin, 
+* Michael Haungs, 
+* Aaron Keen, 
+* John Seng, 
+* Zoe Wood, 
+* John Clements, 
+* David Janzen, 
+* Alex Dekhtyar, 
+* Chris Clark, 
+* Chris Lupo, 
+* Foaad Khosmood, (2011)
+
 
 ##Lecturers
 

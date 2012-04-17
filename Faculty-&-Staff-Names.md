@@ -14,7 +14,7 @@
 * Arthur Bethel, (1968-1970), Philosophy, M.A., U.C.S.B.
 * Neil W. Webre, (1969 -1993), Csc, A.M. Harvard University.
 
-###1970-1975 New Faculty in Csc/Statistics
+##1970-1975 New Faculty in Csc/Statistics
 
 * Emile E. Attala, (1970-1997), Csc, Ph.D., U.C.S.B.
 * Bernard Evans, (1970-xxxx), Csc, Ph.D., Purdue University.
@@ -31,7 +31,7 @@
 * Joseph Grimes, (1973), Csc, Ph.D., Iowa State University.
 * Roy B. Hollstien, (1973-1987), Csc, Ph.D., University of Michigan.
 
-###1976-1980 New Faculty in Csc/Statistics
+##1976-1980 New Faculty in Csc/Statistics
 
 
 * Jay L. Devore, (1978), Statistics, Ph.D., Stanford University.
@@ -40,7 +40,7 @@
 transfer from Mathematics.
 
 
-###1981-1985 New Faculty in Csc/Statistics
+##1981-1985 New Faculty in Csc/Statistics
 
 
 * Ray E. Boche, (1969-1999), Csc, Ph.D., Texas Tech University, former
@@ -56,7 +56,7 @@ Director of Computer Center.
 Northridge.
 
 
-###1984-1990 New Faculty in Csc
+##1984-1990 New Faculty in Csc
 
 
 * Laurian M. Chirica, (1984), Ph.D., UCLA.
@@ -74,7 +74,7 @@ from Electrical Engineering.
 * W. Chris Buckalew, (1990), Ph.D., University of Texas. 
 
 
-###1991-1995 New Faculty in Csc
+##1991-1995 New Faculty in Csc
 
 
 * Gene Fisher, (1991), Csc, Ph.D., UC Irvine.
@@ -84,7 +84,7 @@ from Electrical Engineering.
 * Emilia E. Villareal, (1994), Csc, Ph.D., University of Texas.
 
 
-###1996-2002 New Faculty in Csc
+##1996-2002 New Faculty in Csc
 
 
 * Erika Rogers, (1998), Ph.D. Georgia Institute of Technology.
@@ -98,7 +98,7 @@ USSR.
 U. C. Irvine.
 
 
-###Lecturers
+##Lecturers
 
 
 * Dennis Butler
@@ -112,7 +112,7 @@ U. C. Irvine.
 * Carol Scheftic
 
 
-###Csc Department Staff
+##Csc Department Staff
 
 
 * Lynda A. Alamo, office staff.

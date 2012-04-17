@@ -164,3 +164,7 @@ next steps to become a truly great university...”
 ![image](campus)
 
 Cal Poly Campus and background mountains.
+
+[^1]: San Luis Obispo county, Winsor Publications, Inc. second
+    Edition,1990.
+

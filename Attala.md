@@ -89,14 +89,14 @@ Professor Attala’s tenure as Department Head.[^11]
     Motorola 68000 microprocessor, the Macintosh included many of the
     Lisa’s features at a much more affordable price: $2,500.
 
-![image](attala3)
+![image](attala3.png)
 
 Emile Attala accepting a donation from Bruce Kehring, Service Bureau
 Corp., a Division of CDC, for the Department. Emile’s vision was to
 involve the computer industry with education at the Cal Poly Csc
 Department.
 
-![image](emile1)
+![image](emile1.png)
 
 Emile Attala, King of Backgammon.
 
@@ -140,7 +140,7 @@ Department chairmen. The acquisition of equipment in CSL as well as how
 the lab evolved over 25 years makes an interesting story which is
 developed in another chapter.
 
-![image](chevron-baker)
+![image](chevron-baker.png)
 
 Bill Lind, Manager of Chevron’s Computing Division, and Colleague
 presenting Warren J. Baker, President of Cal Poly, $10,000 for Csc
@@ -215,7 +215,7 @@ even significant use in the United States, yet remained a formal means
 of communicating algorithms for over 20 years as seen in the ACM
 Collected Algorithms.
 
-![image](a-zane)
+![image](a-zane.png)
 
 Zane Motteler with his computers.
 

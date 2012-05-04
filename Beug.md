@@ -17,7 +17,7 @@ professional development by the faculty.
 Over 250 computer science alumni have listed themselves on the alumni
 web page by using www.csc.calpoly.edu/alum or www.csc.calpoly.edu.
 
-![image](beug2)
+![image](beug2.png)
 
 Jim Beug, Computer Science Department Chair.
 
@@ -165,7 +165,7 @@ name, Joseph L. Moore.
 > awake at night trying to figure out the future, and it’s beyond
 > comprehension. But I never want to stop learning.”
 
-![image](beug1)
+![image](beug1.png)
 
 Professor James Beug in a classroom in the Computer Science Building.
 
@@ -239,7 +239,7 @@ projection panel used for class demos. Silicon Graphics has been very
 generous to the College of Engineering, donating more than $200,000 in
 equipment in recent years.[^20]
 
-![image](liu-lab)
+![image](liu-lab.png)
 
 Professor and author, Mei-Ling Liu, teaching about her favorite subject,
 distributed computing.
@@ -282,7 +282,7 @@ Industrial Advisory Council. In this distinction, Dan, joins David
 Intersimone. (Csc 1973) of Borland International the department’s 1994
 honoree.
 
-![image](weeks)
+![image](weeks.png)
 
 Dan Weeks, (Csc 1983) College of Engineering Medallion Award winner for
 1995.
@@ -307,7 +307,7 @@ something that meant so much to me as a student.” She volunteered her
 time to practice sessions and simulated contests that lasted up to five
 hours with progressively difficult problems.
 
-![image](k-luce)
+![image](k-luce.png)
 
 Kathleen Luce, Coach of the 1999 ACM programming team.
 
@@ -325,7 +325,7 @@ Canada; Alberg Ludwigs University, Freiburg, Germany; St. Petersburg
 Inisitute of Fine Mechanics and Optics, Russia and the University of
 Bucharest, Romania.
 
-![image](team98)
+![image](team98.png)
 
 Cal Poly Gold Team, Vania Maldonado, Bob Mathews, and Ray Lee.
 
@@ -457,7 +457,7 @@ achievement, the Computer Science Department and the College of
 Engineering presented Gary Bloom with the 1999 Professional Achievement
 Award.
 
-![image](pat-judy-bloom)
+![image](pat-judy-bloom.png)
 
 Fellow alumni came to support Gary Bloom when he gave the keynote
 address at the Computer Science Banquet in May, 1999. Left to Right:
@@ -531,11 +531,11 @@ Systems Laboratory, in 14-232, currently has 19 HP Kayak XA Pentium
 II/450 machines bootable to Linux, Minux, or Windows NT. All machines
 are fully network connected with laser printer facilities.
 
-![image](buckalew1)
+![image](buckalew1.png)
 
 Baby shower for Chris and Millie in January, 1995.
 
-![image](fisher-lab)
+![image](fisher-lab.png)
 
 Gene Fisher directing the research of a student, Makram Abu-shakra.
 
@@ -599,7 +599,7 @@ programming language; students who are proficient in C++ have not had
 problems making the transition. Typically, an instructor will provide
 programming samples and handouts to help you make the transition.
 
-![image](dalby-hitch)
+![image](dalby-hitch.png)
 
 John Dalbey and Lew Hitchner at a Computer Science Department party and
 Pat Wheatley in the background.

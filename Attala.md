@@ -294,12 +294,12 @@ Patrick Marsh, a graduate student in the Computer Science and Statistics
 Department, teaches in the areas of microprocessors, operating systems,
 and statistical computation.[^13]
 
-![image](keller3)
+![image](keller3.png)
 
 Elmo A. Keller received the 1982 School of Science and Mathematics
 Teaching and Research Award.
 
-![image](dana-mc)
+![image](dana-mc.png)
 
 Left to right: Charles Dana, (1982) programming languages and core
 sequence; Zane Motteler (1982) compilers, microprocessors, Director CPE

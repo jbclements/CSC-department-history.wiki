@@ -30,7 +30,7 @@ the first generation Finnish-Americans, who, way ahead of their time,
 struggled to make the United States a more equitable society”– hence his
 third book, Blueberry God, The Education of a Finnish-American.]
 
-![image](reino)
+![image](reino.png)
 
 Janice Zoradi, Lynda Alamo, Reino Hannula, and Haley Landis.
 
@@ -217,7 +217,7 @@ interested in improving upon it. But those improvements should also be
 freely shared. This same concept has supported centuries of scientific
 discovery. Will it find a place in the software corporate world?]
 
-![image](reino2)
+![image](reino2.png)
 
 Jim Daly, Reino Hannula, and Janice Zoradi at Reino’s retirement dinner
 on December 11, 1981.

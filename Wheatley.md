@@ -46,7 +46,7 @@ member of Cal Poly’s crop science faculty. He said he is happy with his
 new position and appreciates “ the endorsement of my colleagues and the
 Dean.”
 
-![image](a-pat)
+![image](a-pat.png)
 
 Patrick Wheatley, Computer Science Department Chairman, and joint author
 with Curtis Gerald of “Applied Numerical Analysis”, Addison Wesley, 7 th
@@ -176,7 +176,7 @@ the MIT’s Artificial Intelligence Laboratory. Winston is recognized
 internationally as one of the most enthusiastic developers of AI
 techniques.
 
-![image](len2)
+![image](len2.png)
 
 Len and Hope Myers at a faculty party.
 
@@ -236,17 +236,17 @@ A bridge course assists students who have taken Pascal, Modula-2, or any
 other algol-type language at Cal Poly or at a community college.
 Computer science majors are also required to learn C or C++ and Unix.
 
-![image](chris-g)
+![image](chris-g.png)
 
 Left to right: Chris Buckalew, (1990) graphics and core sequence; Gene
 Fisher, (1991) Director graduate program, compilers, and software
 engineering.
 
-![image](john-912)
+![image](john-912.png)
 
 Professor John Connely in his office.
 
-![image](lois-912)
+![image](lois-912.png)
 
 Professor Lois Brady teaches in the areas of discrete mathematics and
 computer science theory.

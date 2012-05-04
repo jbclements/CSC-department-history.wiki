@@ -13,7 +13,7 @@ of President Warren Baker. Roger joined the Cal Poly faculty in 1984. He
 taught for 26 years at Iowa State University after earning his B.S. and
 Ph.D. in electrical engineering.
 
-![image](roger-chair)
+![image](roger-chair.png)
 
 Roger Camp, Computer Science Department Chairman.
 
@@ -33,7 +33,7 @@ building 14. If you thought they were always there, it means you came
 after Camp’s tenure. If you came before, you know the importance of
 those windows while walking in the narrow hallway of Building 14.]
 
-![image](roger-c1)
+![image](roger-c1.png)
 
 President Warren J. Baker, Tandem Representative; Don Fowler, Roger
 Camp, and Alan Bell. Tandem donation for literacy laboratory.
@@ -131,7 +131,7 @@ print servers with laser printers. Network software, application
 packages and the hardware brought the cost of the Tandem donation to
 over $440,000.00.
 
-![image](peter-lee)
+![image](peter-lee.png)
 
 Dean of the College of Engineering, Peter Y. Lee and Larry Voss,
 Assistant to President Warren J. Baker.
@@ -255,17 +255,17 @@ Ph.D., Colorado State University; John B. Connely, (1970-2000), Csc,
 Ph.D, USC (Transfer from Education.); Clinton A. Staley, (1988), Csc,
 Ph.D, UCSB.
 
-![image](chirica1)
+![image](chirica1.png)
 
 Warren J. Baker and representatives from TRW present Laurian Chirica
 with the Excellence in Teaching Award.
 
-![image](lois-r)
+![image](lois-r.png)
 
 Left to right: Lois Brady, (1988) theory and core sequence; Ron Oliver,
 (1988) core sequence and networks.
 
-![image](dourson1)
+![image](dourson1.png)
 
 Bob Dourson, who had 25 years in the computer industry before coming to
 the Csc Department, retired in the Spring of 1987 after 20 years at Cal

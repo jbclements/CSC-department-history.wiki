@@ -15,7 +15,7 @@ over 90% of those admitted reporting for registration.
 The department was allocated 36.1 full time positions of which 25 were
 in computer science.
 
-![image](webre1)
+![image](webre1.png)
 
 Neil Webre , Computer Science and Statistics Department Chair.
 
@@ -112,7 +112,7 @@ outlines the main part of the Csc curriculum in 1984.[^15]
 
 -   Csc 461,462,463: Senior Project.
 
-![image](curic)
+![image](curic.png)
 
 Computer Science Curriculum Flowchart in 1984.
 
@@ -150,7 +150,7 @@ served through June, 1986. My total term is this rather wild sequence of
 department changes, school changes, and head/chair changes was 2.5
 years.\`"
 
-![image](ellen1)
+![image](ellen1.png)
 
 Ellen Stier, Department Administrative Analyst in February,1990.
 
@@ -279,7 +279,7 @@ The two courses in microcomputer architecture and programming over the
 next 12 years used the HP 64000 systems as their primary instructional
 support involving Professors Keller, Motteler, and Camp.
 
-![image](zane2)
+![image](zane2.png)
 
 Zane Motteler teaching students in the microprocessor laboratory.
 Students are using HP 64000 emulators to monitor their software written
@@ -311,19 +311,19 @@ University, Leonard D. Myers, (1984), Csc, Ph.D., University of Kansas,
 Roger Camp, transfer from EE Department, Gilbert Keas, (1984), CSL
 technician, Cal Poly University.
 
-![image](laurian-le)
+![image](laurian-le.png)
 
 Left to right: Laurian Chirica, (1984) data base and core sequence;
 Leonard Myers, (1984) expert systems, algorithms, and core sequence,
 Graduate Coordinator.
 
-![image](john-cd)
+![image](john-cd.png)
 
 Left to right: John Connely, (1984) core sequence and operating systems;
 Clinton Staley, (1988) core sequence and software engineering; Daniel
 Stearns, (1986) software engineering and computer architecture.
 
-![image](nrz)
+![image](nrz.png)
 
 Neil Webre, Roger Camp, and Zane Motteler at retirement dinner on May
 27,1993.

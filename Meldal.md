@@ -21,7 +21,7 @@ providing future computer science and computer engineering professionals
 with a solid foundation in their profession, coupled with a true can-do
 attitude when faced with new challenges.
 
-![image](a-sigurd)
+![image](a-sigurd.png)
 
 Department Chair, Sigurd Meldal, meeting with the Computer Science
 Department Industrial Advisory Board.
@@ -99,7 +99,7 @@ industry is a reward in itself.\`"
 There are currently about 300 Cal Poly graduates working for Cisco
 Systems.
 
-![image](hugh-smith)
+![image](hugh-smith.png)
 
 Professor Hugh Smith works with students in the Cisco Systems Advanced
 Networks Laboratory, which allows 32 students to perform experiments
@@ -115,7 +115,7 @@ The Csc department is found under the Engineering Departments/Computer
 subcategory, and are ranked “number one” in the nation among the
 undergraduate (non-Ph.D. granting) institutions.[^28]
 
-![image](franz)
+![image](franz.png)
 
 Franz Kurfess and Pat Wheatley discussing a computer science issue with
 backdrop of Morro Bay.
@@ -160,7 +160,7 @@ Teacher. Stier, who was described as \`"the glue that holds the
 department together,\`" was named Outstanding Staff. Each award is given
 to only three employees each year.
 
-![image](a-ellen)
+![image](a-ellen.png)
 
 Ellen Stier, Cal Poly Outstanding Staff Award Winner, 1999-2000.
 
@@ -184,7 +184,7 @@ staff are nominated by faculty, staff or students, and are also selected
 by a committee of past awardees. Staley and Stier were both honored at
 university-wide events during Fall 2000.
 
-![image](staff-01)
+![image](staff-01.png)
 
 Office staff celebrating Ellen Stier’s Outstanding Staff award. Diane
 Goldman, Ellen Stier, Sigurd Meldal; Department Chairman, and Haley
@@ -270,7 +270,7 @@ work in teams to build a large software system. Students are required to
 complete a co-operative education experience prior to enrollment in the
 capstone courses.
 
-![image](erika-lab)
+![image](erika-lab.png)
 
 Erika Rogers working with students in her laboratory.
 
@@ -335,7 +335,7 @@ have entered into the faculty early retirement program, which allows
 them to be involved with the Csc faculty and students while teaching
 part time.
 
-![image](clint-gene)
+![image](clint-gene.png)
 
 Key faculty in the software engineering program. Left to right: Clint
 Staley, and Gene Fisher.

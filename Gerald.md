@@ -156,7 +156,7 @@ Analysis”, Addison Wesley, written by Curtis F. Gerald and Patrick
 Wheatley. Not many books go to the seventh edition and not many people
 are still writing at 87. Surprising? Not to us – we know Curtis.]
 
-![image](curtis2)
+![image](curtis2.png)
 
 Curtis F. Gerald and Daniel Stubbs, both provided leadership as
 Department Heads.
@@ -197,7 +197,7 @@ October 5, 1969, written by Dean Clyde Fisher.
 > lecture rooms, 6 laboratories for the Computer Center which recently
 > was equipped with the College’s main computer, an IBM 360/40.
 
-![image](building-14)
+![image](building-14.png)
 
 Two students in the west patio outside the Computer Science Building.
 
@@ -219,7 +219,7 @@ engineering, networks, distributed computing, knowledge-based systems,
 micro computers, object oriented programming, and event driven
 programming had barely been dreamed of in 1969.]
 
-![image](curtis1)
+![image](curtis1.png)
 
 Curtis F. Gerald and Programmer, Marc Lewis, at work on the IBM 360-40
 in 1971.
@@ -250,7 +250,7 @@ batches, and they soon overwhelmed the processing capacity. We were
 queuing from a finite population, and turnaround time leveled off at
 around 25-30 hours.
 
-![image](cards)
+![image](cards.png)
 
 Queues of jobs waiting to be processed by the IBM 360-40 at the Computer
 Center in 1970.
@@ -277,7 +277,7 @@ on Saturday nights you knew we were determined to support computer
 science. A comforting thought as long as you didn’t have to clamber out
 of bed and actually be there.
 
-![image](ray-b)
+![image](ray-b.png)
 
 Ray Boche, Computer Center Director in 1969.
 
@@ -480,20 +480,20 @@ computer.” The big emphasis was solving “real world” problems, using
 modeling, mathematics, statistics or probability. Programming was the
 vehicle one learned to be able to use the computer.
 
-![image](bernie)
+![image](bernie.png)
 
 Bernie Evans and Curtis Gerald in 1971.
 
-![image](sbk)
+![image](sbk.png)
 
 Three Csc faculty members in earlier years: Daniel Stubbs, Craig
 Hollingworth (student), Jim Beug, and Elmo A. Keller.
 
-![image](bayne2)
+![image](bayne2.png)
 
 Jay Bayne in Computer Science patio.
 
-![image](a-john)
+![image](a-john.png)
 
 John Hsu came to Cal Poly in 1970, was a key faculty member in systems
 programming, and retired in 2002.

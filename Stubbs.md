@@ -9,7 +9,7 @@ became acting Head until the Department recommended Daniel Stubbs as the
 new Head and this action was approved by Dean Clyde Fisher, and the
 appointment made by President Robert E Kennedy in the Fall of 1972.
 
-![image](dan-staf)
+![image](dan-staf.png)
 
 Daniel Stubbs with the Computer Science office staff, left to right:
 Clary Lobato, Janice Zoradi, Meri Kay Gurnee, Daniel Stubbs, and Lynda
@@ -109,7 +109,7 @@ computer science has evolved a long way over the past quarter of a
 century. Nevertheless in 1973, students in the M.S. program had to solve
 a “real computer related problem” outside the domain of the university.
 
-![image](stearns2)
+![image](stearns2.png)
 
 Daniel Stearns, graduate of Cal Poly University and UC Berkeley, now a
 Csc Faculty member.
@@ -179,22 +179,22 @@ were chosen because of excellence in one of the following areas:
 
 -   Outreach to the community.
 
-![image](stubbs1)
+![image](stubbs1.png)
 
 Daniel Stubbs as Computer Science and Statistics Department Head.
 
-![image](ncjj)
+![image](ncjj.png)
 
 Neil Webre, Curtis Gerald, Jay Bayne, and John Hsu in the early days of
 the Computer Science Department.
 
-![image](grimes-luthra)
+![image](grimes-luthra.png)
 
 Left to right: Sham Luthra, (1972) operations research and core
 sequence; Joseph Grimes (1973) director of CSL and CPE programs,
 networks and computer architecture.
 
-![image](a-roy)
+![image](a-roy.png)
 
 Roy Holstien, started at Cal Poly in 1973 and retired in 1987. Roy
 taught in the areas of numerical analysis as well as continuous and

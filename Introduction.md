@@ -124,7 +124,7 @@ the state. And it was on March 8, 1901, that legislation founding
 California Polytechnic School was signed into law after six years of
 debate.
 
-![image](poly)
+![image](poly.png)
 
 Early Photograph of Cal Poly.
 
@@ -139,12 +139,12 @@ Cal Poly carries out its “learn by doing” via hands-on learning through
 a project and design-centered curriculum. In the College of Engineering
 there are more than 80 laboratories occupying 160,000 square feet.[^2]
 
-![image](./mcphee.jpg)
+![image](./mcphee.png)
 
 Julian A. McPhee, President of Cal Poly, 1933-1966, strongly advocated
 “hands-on” learning through project and design centered courses.
 
-![image](kennedy)
+![image](kennedy.png)
 
 Robert Edwin Kennedy, President of Cal Poly, 1967-1979, said, “We
 believe it is not a question of either occupational or broad cultural
@@ -152,7 +152,7 @@ training. Education must include both. And it should be remembered that
 the difference in emphasis and the ways and means used by different
 colleges give American education much of its strength.”
 
-![image](baker)
+![image](baker.png)
 
 Warren J. Baker, President of Cal Poly, since 1979, “Cal Poly is in a
 state of transition–a transition that will certainly preserve the
@@ -161,7 +161,7 @@ is manifested. Not only is this change desirable, it is necessary if we
 are going to maintain the momentum Cal Poly has gathered and take the
 next steps to become a truly great university...”
 
-![image](campus)
+![image](campus.png)
 
 Cal Poly Campus and background mountains.
 

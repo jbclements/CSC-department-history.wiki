@@ -36,7 +36,7 @@ of a Cal Poly degree. We can do this by hiring excellent faculty,
 attracting excellent students, and working with students to increase
 their involvement and commitment to educational excellence.
 
-![image](tim1)
+![image](tim1.png)
 
 Tim Kearns as Department Chair.
 
@@ -116,7 +116,7 @@ computer science side. Students from the courses have already accepted
 positions in bioinformatics at leading edge biotechnology
 companies.[^32]
 
-![image](mentor-new)
+![image](mentor-new.png)
 
 New Faculty and Mentors. Back row: (Mentors) Gene Fisher, Len Myers, Dan
 Stearns. Front row: (New Faculty) Phil Nico, Clark Turner, Franz
@@ -131,7 +131,7 @@ alumnus Paul R. Bonderson, Jr. His gift will establish the Bonderson
 Advanced Software Design Studio, a flexible modern laboratory where
 effective, interactive teaching can occur.
 
-![image](phil-nico)
+![image](phil-nico.png)
 
 Phil Nico carries on the Unix tradition at Cal Poly Computer Science
 Department.
@@ -146,7 +146,7 @@ will be enhanced; and hallways will be built to accommodate future
 expansion toward Dexter Lawn. Air conditioning and lighting are slated
 for replacement and raised floors and carpeting will be installed.
 
-![image](erica-grad)
+![image](erica-grad.png)
 
 Master of Ceremonies, Erika Rogers, introducing graduates at the 2002
 Computer Science Department Spring Commencement Ceremony.
@@ -160,7 +160,7 @@ will allow the department to take a quantum leap in terms of modernizing
 the space and making it usable for the interactive teaching modes used
 throughout the curriculum.
 
-![image](turner1)
+![image](turner1.png)
 
 Clark Turner at a faculty dinner in 2002, in the background to the left,
 Ray Boche and Chris Buckalew.
@@ -174,12 +174,12 @@ communications Systems Inc. He serves on the College of Engineering
 Dean’s Advisory Council and the College’s Centennial Campaign Committee.
 He was the college of Engineering Honored Alumnus for 2001.[^33]
 
-![image](cejjr)
+![image](cejjr.png)
 
 Old Soldiers fading away. Retirement dinner for Charles Dana, Elmo A.
 Keller, John Hsu, John Connely, and Ray Boche held June 8, 2002 at the
 Veranda Cafe on the Cal Poly Campus.
 
-![image](hasmik)
+![image](hasmik.png)
 
 Lois Brady and Hasmik Paulson enjoying a department dinner.

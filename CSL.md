@@ -28,7 +28,7 @@ support with Neal Pollack dealing with hardware and Alan Bell as
 software manager. Daniel Stearns followed Joseph Grimes in 1985 as
 Faculty Director of CSL.
 
-![image](don1)
+![image](don1.png)
 
 Don Erickson, CSL Director since 1987.
 
@@ -71,7 +71,7 @@ CSL maintains computers (hardware and software), network connection, and
 printing facilities for all faculty, teaching assistants, and staff
 offices.
 
-![image](csl-staaff)
+![image](csl-staaff.png)
 
 1988 CSL staff members, Left to Right: Gilbert Keas, Haley Landis, and
 Alan Bell.
@@ -158,7 +158,7 @@ other computers on campus.
 
 ### Networks
 
-![image](87-network)
+![image](87-network.png)
 
 Diagram of a 1988 CSL Network, the Pyramid 98X, Sequent Balance 8000,
 Sun Workstations, a PBX switch, and a connection to SLONET which
@@ -176,7 +176,7 @@ SLONET was a broadband network which connected the CSL LAN to all the
 other LANs around campus, allowing access to other computer resources on
 campus.
 
-![image](a-staff)
+![image](a-staff.png)
 
 Computer Science staff, Left to right: Don Erickson, Ellen Stier, Alan
 Bell, Diane Goldman, Gilbert Keas, and Haley Landis.
@@ -215,7 +215,7 @@ enough equipment for 32 students to perform network experiments
 simultaneously, using switches, hubs, routers with Voice Over IP as well
 as ATM, fast ethernet, token ring, and ISDN capabilities.
 
-![image](a-byrun)
+![image](a-byrun.png)
 
 Byron Smith, technician Computer Systems Laboratory.
 

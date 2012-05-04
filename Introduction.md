@@ -139,7 +139,7 @@ Cal Poly carries out its “learn by doing” via hands-on learning through
 a project and design-centered curriculum. In the College of Engineering
 there are more than 80 laboratories occupying 160,000 square feet.[^2]
 
-![image](mcphee)
+![image](./mcphee.jpg)
 
 Julian A. McPhee, President of Cal Poly, 1933-1966, strongly advocated
 “hands-on” learning through project and design centered courses.

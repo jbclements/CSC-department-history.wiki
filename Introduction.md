@@ -154,12 +154,16 @@ colleges give American education much of its strength.”
 
 ![image](baker.png)
 
-Warren J. Baker, President of Cal Poly, since 1979, “Cal Poly is in a
+Warren J. Baker, President of Cal Poly, 1979-2011, “Cal Poly is in a
 state of transition–a transition that will certainly preserve the
 character of Cal Poly, but will change the way in which that character
 is manifested. Not only is this change desirable, it is necessary if we
 are going to maintain the momentum Cal Poly has gathered and take the
 next steps to become a truly great university...”
+
+![image](armstrong.png)
+
+Jeffrey Armstrong, President of Cal Poly since 2011.
 
 ![image](campus.png)
 

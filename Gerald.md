@@ -413,7 +413,7 @@ Beug pushed hard for UNIX and networks. Many of the courses we now teach
 relative to these two areas were developed initially by Jay Bayne, Jim
 Beug or Joe Grimes. Jim held the record in the Csc Department for
 providing leadership as Chair for the longest tenure, while Joe probably
-holds the record for principle investigator receiving the most grants.
+holds the record for principal investigator receiving the most grants.
 
 -   Jay S. Bayne, (1973), Csc, Ph.D., UCSB
 
@@ -461,13 +461,14 @@ time when most schools were doing Fortran on card based batch systems.
 
 Unix and C have been an integral part of the program from that time.
 Over the years we have had variations of Unix such as Solaris, SunOS,
-AIX, HPUX, BSD and System V Unix. Jay Bayne, Jim Beug, John Hsu, Elmo A.
+AIX, HPUX, BSD, System V Unix, and various flavors of Linux.
+Jay Bayne, Jim Beug, John Hsu, Elmo A.
 Keller, John Connely and others have used Unix or a derivative such as
 Xinu, MINIX, or Linux to teach operating system classes since that time.
 
 Charles Welty, James Bohle and Corine Bickley, all with M.S. degrees in
 Csc were hired in 1971-72. They taught for 2 years and then went back to
-school to earn a Ph.D. James C. Daly was hired in 1972 and later in
+school to earn Ph.D.'s.  James C. Daly was hired in 1972. Later, in
 1984, when Csc and Statistics each became separate departments, James
 became the first Chairman of the Statistics Department. Sham S. Luthra
 was hired in 1972 to teach operations research courses in the Csc

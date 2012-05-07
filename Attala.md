@@ -31,9 +31,7 @@ programming in general. The CSL had computers running CPM developed by
 Digital Research which had been donated to Cal Poly, as well as D.R.
 Pascal and PL/I compilers.
 
-[
-
-Editor’s Note: I well remember Dr. Gary Kildall’s visits to Cal Poly. He
+[Editor’s Note: I well remember Dr. Gary Kildall’s visits to Cal Poly. He
 gave presentations to the operating system classes on the file system
 organization of CPM. He related to us how he designed the file system
 and why he organized it that way. Very interesting and his code, I
@@ -131,7 +129,7 @@ Neal Pollack dealing with hardware and Alan Bell as software manager.
 Daniel Stearns followed Joseph Grimes as Faculty Director of CSL.
 
 Neal Pollack left Cal Poly in the Spring of 1987, and the department
-hired Don Erickson for CSL manager. Don, our current manager commented,
+hired Don Erickson for CSL manager. Don commented
 that “every piece of equipment since he started has been replaced and
 every network restructured.” He estimates that the equipment in CSL is
 worth over $10,000,000.00. Ron Oliver, Ray Boche, and Chris Buckalew
@@ -207,13 +205,13 @@ goals:
     code.
 
 The language designed became Algol 58, a descendant of Fortran, with
-several new features such as data types. The language read more like an
-algorithm than did Fortran. A second meeting was held in France, in
-1960, where Algol was described in BNF form. In this time period,
-excellent Algol compilers were available, but Algol 60 never achieved
-even significant use in the United States, yet remained a formal means
-of communicating algorithms for over 20 years as seen in the ACM
-Collected Algorithms.
+several new features such as data types. The language's programs read
+more like an algorithm than did Fortran's. A second meeting was held in
+France, in 1960, where Algol was described in BNF form. In this time
+period, excellent Algol compilers were available, but Algol 60 never
+achieved significant use in the United States. Despite this, it remained a
+formal means of communicating algorithms for over 20 years as seen in
+the ACM Collected Algorithms.
 
 ![image](a-zane.png)
 
@@ -246,10 +244,10 @@ on its simplicity and ease of use.
 ### Decision Time
 
 If you had a vote in 1978-1979, how would you vote? Algol, PL/I, or
-Pascal, remember we had IBM equipment and PL/I was big and powerful.
+Pascal? Remember, we had IBM equipment and PL/I was big and powerful.
 
-Algol lost, not popular enough in the U. S. and because of its i/o
-statements in spite of Bob Dourson’s gallant effort on its behalf. PL/I
+Algol lost, as it was not popular enough in the U. S. and because of its i/o
+statements, in spite of Bob Dourson’s gallant effort on its behalf. PL/I
 lost because it was an IBM product with CDC equipment on the horizon for
 the whole State University System and because it was just too large. So
 the decision was Pascal. Simplicity and ease of use ruled.

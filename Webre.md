@@ -146,7 +146,7 @@ The department voted to do it, and the dean agreed with some reluctance.
 Department heads serve indefinitely at the pleasure of the president.
 Chairs serve a fixed three-year term, renewable, being nominated to the
 dean by the department. I was then elected as department chairman, and
-served through June, 1986. My total term is this rather wild sequence of
+served through June, 1986. My total term in this rather wild sequence of
 department changes, school changes, and head/chair changes was 2.5
 years.\`"
 
@@ -179,14 +179,14 @@ as the first Chair of the Statistics Department.
 In 1984, Csc moved to the College of Engineering with interim Dean, Bill
 Horton as the search continued for a permanent Dean. In 1985, Cal Poly
 appointed Duane Bruley, new Dean of Engineering, and he remained as such
-until 1987. At which time, Associate Dean, Peter Y. Lee, took over the
-leadership of the College of Engineering and remains as the College
-leader today. (2002)
+until 1987. At this time, Associate Dean, Peter Y. Lee, took over the
+leadership of the College of Engineering and remained as the College
+leader until Mohammad Noori replaced him in 2005.
 
 Xerox Grant
 -----------
 
-The Computer Science Department with Joe Grimes as principle
+The Computer Science Department, with Joe Grimes as principal
 investigator, Haley Landis in charge of document preparation and
 sections written by many members of the department, sent a grant
 proposal to Xerox Corporation on April 20, 1984. The proposed Xerox 8000
@@ -215,7 +215,7 @@ back at this system, it was excellent for preparing all types of
 documents and gave us the first real experience with a graphical user
 interface. The only minor problem we had turned out to be “heat
 related.” The Star systems were developed in an air conditioned building
-and a workstation in a non-airconditioned faculty office kept it very
+and a workstation in a non-air-conditioned faculty office kept it very
 warm.
 
 Xerox PARC (Palo Alto Research Center) created many computer related
@@ -226,21 +226,21 @@ companies such as Apple, Microsoft and many others. As has been said,
 industry, except themselves.”
 
 The GUI and mouse interface pioneered by Xerox and used on the Star
-workstations were copied by Apple Corporation and Microsoft with their
+workstations were copied by Apple Computer and Microsoft with their
 GUI, as well as X11 and Unix. Star 8000 was an interesting experiment,
-but today in the year 2002, Xerox, is not in the computer vendor market,
+but in the year 2002, Xerox, is not in the computer vendor market,
 yet their copy machines have all kinds of microprocessing capabilities.
 Why Xerox is not a big competitor in the computer industry is an
 interesting story in itself, not to be considered here.
 
-Nevertheless we entered the School of Engineering with a large,
-excellent “state of the art” industrial grant, and the Xerox 8000 system
-exposed our students to a first rate Graphical User Interface, an
-exceptional development environment, and a totally networked cluster of
-workstations. In addition, it helped students and faculty appreciate the
-important issue of “computer – human interface” which would be so
-critical to software design in the near future. Event driven
-programming, indeed, had arrived.
+As a result of this acquisition, we entered the School of Engineering
+with a large, excellent “state of the art” industrial grant, and the
+Xerox 8000 system exposed our students to a first rate Graphical User
+Interface, an exceptional development environment, and a totally
+networked cluster of workstations. In addition, it helped students and
+faculty appreciate the important issue of “computer – human interface
+(HCI)” that would be so critical to software design in the near
+future. Event driven programming, indeed, had arrived.
 
 HP 64000 Grant - Microprocessor Laboratory
 ------------------------------------------
@@ -252,7 +252,7 @@ could be connected to a computer board and plugged into the CPU slot.
 This allowed a user at the 64000 computer to download programs and
 monitor the flow of instructions on the computer board. Thus one could
 build application software or embedded systems on the 64000, download it
-to the board, debug it completely and then burn the eprom which would
+to the board, debug it completely and then burn the EPROM which would
 run on the board. These 64000 systems had cross assemblers, and C cross
 compilers for a wide collection of processors. Switch the pods on the
 emulators and one would have a complete different family of processors.
@@ -283,7 +283,7 @@ support involving Professors Keller, Motteler, and Camp.
 
 Zane Motteler teaching students in the microprocessor laboratory.
 Students are using HP 64000 emulators to monitor their software written
-for a computer board, before building the final eprom to control their
+for a computer board, before building the final EPROM to control their
 embedded system.
 
 Computer Engineering Program

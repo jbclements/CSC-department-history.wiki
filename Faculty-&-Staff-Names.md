@@ -111,6 +111,7 @@ U. C. Irvine.
 * John Bellardo, (2007-), Ph.D., UC San Diego
 * Chris Lupo, (2008-), Ph.D., UC Davis
 * Foaad Khosmood, (2011-), Ph.D., UC Santa Cruz
+* Zackary N. J. Peterson (2013-), Ph.D., Johns Hopkins
 
 
 ##Lecturers
@@ -125,6 +126,10 @@ U. C. Irvine.
 * Robert Ross
 * Arthur Rowland
 * Carol Scheftic
+* Julie Workman
+* Paul Hatalsky
+* Kurt Voelker
+* Hisham Assal
 
 
 ##Csc Department Staff

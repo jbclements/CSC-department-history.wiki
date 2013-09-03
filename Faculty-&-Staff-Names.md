@@ -97,7 +97,7 @@ USSR.
 * Clark Turner, (2000-), J.D., University of Maine School of Law; Ph.D.,
 U. C. Irvine.
 
-##2003-2012 New Faculty in Csc
+##2003-2008 New Faculty in Csc
 
 * Diana Franklin, (2002-2007), Ph.D., UC Davis
 * Michael Haungs, (2002-), Ph.D., UC Davis
@@ -110,6 +110,8 @@ U. C. Irvine.
 * Chris Clark, (2007-2012), Ph.D., Stanford
 * John Bellardo, (2007-), Ph.D., UC San Diego
 * Chris Lupo, (2008-), Ph.D., UC Davis
+
+##2009-2013
 * Foaad Khosmood, (2011-), Ph.D., UC Santa Cruz
 * Zackary N. J. Peterson (2013-), Ph.D., Johns Hopkins
 

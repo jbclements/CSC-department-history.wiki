@@ -113,7 +113,7 @@ U. C. Irvine.
 
 ##2009-2013
 * Foaad Khosmood, (2011-), Ph.D., UC Santa Cruz
-* Zackary N. J. Peterson (2013-), Ph.D., Johns Hopkins
+* Zachary N. J. Peterson (2013-), Ph.D., Johns Hopkins
 
 
 ##Lecturers

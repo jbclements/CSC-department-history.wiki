@@ -113,29 +113,29 @@ U. C. Irvine.
 
 ##2009-2013
 * Foaad Khosmood, (2011-), Ph.D., UC Santa Cruz
-* Zachary N. J. Peterson (2013-), Ph.D., Johns Hopkins
+* Zachary N. J. Peterson, (2013-), Ph.D., Johns Hopkins
 
 
 ##Lecturers
 
-
+* Hisham Assal
 * Dennis Butler
 * John Dalbey
-* Pasha Rostov
-* Bob Schuermann
+* Paul Hatalsky
+* Kari Haworth
+* Mark Hutchenreuther
+* Kurt Mammen
 * Nancy J. Parham
 * Mel Phillips
 * Robert Ross
+* Pasha Rostov
 * Arthur Rowland
 * Carol Scheftic
-* Julie Workman
-* Paul Hatalsky
+* Bob Schuermann
 * Kurt Voelker
-* Hisham Assal
-
+* Julie Workman
 
 ##Csc Department Staff
-
 
 * Lynda A. Alamo, office staff.
 * Jana Favalova, office staff.
@@ -144,7 +144,7 @@ U. C. Irvine.
 * Diane H. Goldman, office staff.
 * Janice Zoradi, office staff.
 * Cindy Bitto, Administrative Analyst.
-* Christy Zolla, Department Coordinator
+* Christy Zolla, Department Coordinator.
 
 
 ###CSL Staff

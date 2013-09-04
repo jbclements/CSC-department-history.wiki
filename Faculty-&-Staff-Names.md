@@ -111,7 +111,8 @@ U. C. Irvine.
 * John Bellardo, (2007-), Ph.D., UC San Diego
 * Chris Lupo, (2008-), Ph.D., UC Davis
 
-##2009-2013
+##2009-2013 New Faculty in Computer Science and Software Engineering
+
 * Foaad Khosmood, (2011-), Ph.D., UC Santa Cruz
 * Zachary N. J. Peterson, (2013-), Ph.D., Johns Hopkins
 

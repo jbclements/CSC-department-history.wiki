@@ -6,7 +6,7 @@
 * Kenneth F. Fuller (1960-xxxx), Statistics, Ph.D., Columbia University.
 * Curtis F. Gerald (1964-1980), Csc, Ph.D., M.I.T.
 * Reino Hannula (1962-1981), Csc, M.S., UCLA.
-* Elmo A. Keller ( 1963-2000), Csc, Ph.D., Iowa State University.
+* Elmo A. Keller (1963-2000), Csc, Ph.D., Iowa State University.
 * Y. Leon Maksoudian, (1963-1994), Statistics, Ph.D., U. of Minnesota.
 * John Groves, (1968), Statistics, Ph.D., Kansas State University.
 * Daniel F. Stubbs, (1963-1997), Csc, Ph.D., Rensselaer Polytechnic.
@@ -97,7 +97,8 @@ USSR.
 * Clark Turner, (2000-), J.D., University of Maine School of Law; Ph.D.,
 U. C. Irvine.
 
-##2003-2008 New Faculty in Csc
+##2003-2011 New Faculty in Csc
+
 
 * Diana Franklin, (2002-2007), Ph.D., UC Davis
 * Michael Haungs, (2002-), Ph.D., UC Davis
@@ -111,7 +112,8 @@ U. C. Irvine.
 * John Bellardo, (2007-), Ph.D., UC San Diego
 * Chris Lupo, (2008-), Ph.D., UC Davis
 
-##2009-2013 New Faculty in Csc and Software Engineering (SE)
+##2011- New Faculty in Csc and Software Engineering (SE)
+
 
 * Foaad Khosmood, (2011-), Ph.D., UC Santa Cruz
 * Zachary N. J. Peterson, (2013-), Ph.D., Johns Hopkins
@@ -119,28 +121,82 @@ U. C. Irvine.
 
 ##Lecturers
 
-* Hisham Assal
+* Hisham Assal, (2012-), Ph.D., UCLA
+* Brett Armstrong (2013-), M.S., Cal Poly
+* Eric Augustine (2013-), M.S., Cal Poly
+* Hoang Bao
+* George Bekey
+* Jeff Bergamini (2004-2007), M.S., Cal Poly
+* Eric Buchholz (2003-2004), M.S., Cal Poly
+* Millie Buckalew
 * Dennis Butler
-* John Dalbey
-* Paul Hatalsky
-* Kari Haworth
-* Mark Hutchenreuther
-* Kurt Mammen
-* Nancy J. Parham
-* Mel Phillips
-* Robert Ross
+* John Campbell
+* Fred Clegg
+* John Dalbey (1980-), Ph.D., UC Berkeley
+* Donald E. Erickson
+* Bryan Estrada
+* Lori Fisher
+* Christina Forney
+* Richard Fryer
+* ? Fox
+* Paul Goldberg
+* Adam Gray
+* ? Gridley
+* Andy Guyader
+* Paul Hatalsky (2007-), M.S., Cal Poly
+* Kari Haworth (2011-), M.S., Stanford
+* Timothy Hawkins
+* Stephanie Hunting
+* Nush Huvannisian
+* Mark Hutchenreuther (1997-2012), M.S., CSU Northridge
+* ? Jaffar
+* Carol Le
+* Al Lipper
+* ? Lovelace
+* Charles Lytle
+* Kurt Mammen (?-), M.S., Cal Poly
+* Michele McAustin
+* John Mellor
+* Beth Meyer
+* Kimberly Nico (2003-2004), M.S., UC Davis
+* Graham O'Daniel
+* Kevin O'Gorman, Ph.D., UC Santa Barbara
+* Nancy J. Parham (?-2009), M.S., CSU San Bernardino
+* Devon Parham (2005-2007)
+* Ngan Phan (2006-2007) 
+* Mel Phillips (1998-2007), Ph.D., Oklahoma
+* John Pietch (2004-2005)
+* ? Pond (2004)
+* Greg Porter (2009)
+* Lorraine Rellick (2003)
+* Robert Ross (2003-2009), Ph.D., UC Berkeley
+* Lonny Rollins (2003-2007)
 * Pasha Rostov
-* Arthur Rowland
+* Ken Rothmuller (2006-2007)
+* Arthur Rowland (?-2003)
 * Carol Scheftic
 * Bob Schuermann
-* Kurt Voelker
-* Julie Workman
+* Randy Scovil (2006-), M.S. Cal Poly
+* Lauri Silvestri (2003-2005)
+* Judy Tantivongsathaporn (2003-2004)
+* John Tucker (2005-2006)
+* Kurt Voelker (2006-), M.S., Cal Poly
+* Michael Wagner (2006)
+* ? Wang
+* Robert Webb (2007-2009)
+* Walter Whipple (2014-), Ph.D., University of Michigan
+* Julie Workman (2004-), M.S., Cal Poly
+* Winnie Yick
+* Linda Zhou
+
 
 ##Csc Department Staff
 
+
 * Lynda A. Alamo, office staff.
+* Susanne Brownlee, Administrative Analyst.
 * Jana Favalova, office staff.
-* Haley Landis, office staff
+* Haley Landis, office staff.
 * Ellen M. Stier, Administrative Analyst.
 * Diane H. Goldman, office staff.
 * Janice Zoradi, office staff.
@@ -152,12 +208,15 @@ U. C. Irvine.
 
 
 * Ralph Nicovich, (1978-1983), CSL Manager.
-* Donald E. Erickson, (1987), CSL Manager.
+* Donald E. Erickson, (1987-2000), CSL Manager.
 * Alan Bell
 * Gilbert Keas
 * Haley Landis
 * Neal Pollack
 * Gerhard Vanderloop
-* Byron Smith
+* Byron Smith (2000-2012), Systems Administrator.
 * Jerry Derby
 * Tom Cubanski
+* Brian Hagen
+* Alan Pence (2011- ), Operating Systems Analyst.
+* Greg Porter (2007-2010), Operating Systems Analyst / Systems Administrator.

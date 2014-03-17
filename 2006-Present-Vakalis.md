@@ -7,17 +7,12 @@ quite a number of candidates, but one of them was head and shoulders
 and correct decision, and the last seven years have been fruitful and
 happy.
 
-There's *so much* to say here...
 
-## Arrivals, Departures
+## California Budget Crunch
 
-- Cindy Bitto (?)
-- Christy Zolla
-- Susanne Brownlee
-- Alexander Dekhtyar, 2007
-- Chris Lupo, 2008
-- John Bellardo
-- Foaad Khosmood
-- Zachary Peterson, 2013
+* furloughs!
+* "mega-" classes
+
+## New Dean, Provost, President.
 
 

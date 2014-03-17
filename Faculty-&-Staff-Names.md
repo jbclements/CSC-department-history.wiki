@@ -59,18 +59,17 @@ Northridge.
 ##1984-1990 New Faculty in Csc
 
 
+* Leonard D. Myers, (1984-2009?), Csc, Ph.D., University of Kansas.
 * Laurian M. Chirica, (1984-2009?), Ph.D., UCLA.
 * Timothy J. Kearns, (1985-), Csc, Ph.D., University of Notre Dame.
 * Maureen C. Mellon, (1985-?), Csc, M.S., Drexel University.
-* Leonard D. Myers, (1984-2009?), Csc, Ph.D., University of Kansas.
 * John B. Connely, (1970-2000), Csc, Ph.D, USC. Transfer from Education.
-* Clinton A. Staley, (1988-), Csc, Ph.D, UCSB.
 * Daniel Stearns, (1986-2010?), Csc, M.S., California Polytechnic State University.
+* Clinton A. Staley, (1988-), Csc, Ph.D, UCSB.
 * Lois Brady, (1988-2004), Ph.D., University of Wisconsin.
 * James Etheredge, (1988-1991), Ph.D., Southwestern Louisiana.
 * S. Ron Oliver, (1988-1997), Ph.D., Colorado State University.
-* Roger Camp (1984-1993), Csc, Ph.D., Iowa State University. Transfer
-from Electrical Engineering.
+* Roger Camp (1984-1993), Csc, Ph.D., Iowa State University. Transfer from Electrical Engineering.
 * W. Chris Buckalew, (1990-), Ph.D., University of Texas. 
 
 
@@ -105,10 +104,11 @@ U. C. Irvine.
 * Aaron Keen, (2002-), Ph.D., UC Davis
 * John Seng, (2003-), Ph.D., UC Davis
 * Zoe Wood, (2003-), Ph.D., Caltech
-* John Clements, (2005-), Ph.D., Northeastern
+* John Clements, (2005-), Ph.D., Northeastern University
 * David Janzen, (2006-), Ph.D., University of Kansas
+* Ignatios Vakalis, (2006-), Ph.D., Western Michigan University
 * Alex Dekhtyar, (2007-), Ph.D, University of Maryland, College Park
-* Chris Clark, (2007-2012), Ph.D., Stanford
+* Chris Clark, (2007-2012), Ph.D., Stanford University
 * John Bellardo, (2007-), Ph.D., UC San Diego
 * Chris Lupo, (2008-), Ph.D., UC Davis
 
@@ -144,7 +144,7 @@ U. C. Irvine.
 * ? Gridley
 * Andy Guyader
 * Paul Hatalsky (2007-), M.S., Cal Poly
-* Kari Haworth (2011-), M.S., Stanford
+* Kari Haworth (2011-2014), M.S., Stanford
 * Timothy Hawkins
 * Stephanie Hunting
 * Nush Huvannisian
@@ -154,7 +154,7 @@ U. C. Irvine.
 * Al Lipper
 * ? Lovelace
 * Charles Lytle
-* Kurt Mammen (?-), M.S., Cal Poly
+* Kurt Mammen (2002-), M.S., Cal Poly
 * Michele McAustin
 * John Mellor
 * Beth Meyer

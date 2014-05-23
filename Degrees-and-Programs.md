@@ -7,6 +7,7 @@ Over the years, the Cal Poly department of Computer Science has been involved in
 * Master of Science in Computer Science (?-Present)
 
 ## Minors
+* Minor in Computer Science
 
 ## Concentrations
 

@@ -7,7 +7,9 @@ Over the years, the Cal Poly department of Computer Science has been involved in
 * Master of Science in Computer Science (?-Present)
 
 ## Minors
-* Minor in Computer Science
+* Minor in Computer Science (?-Present)
+* Cross-disciplinary Minor in Data Science (DATA, planned for 2015)
+* Cross-disciplinary Minor in Computing for Interactive Arts (CIA, planned for 2015)
 
 ## Concentrations
-
+* CSC concentration in Interactive Entertainment (planned for 2015)

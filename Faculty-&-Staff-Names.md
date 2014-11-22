@@ -3,7 +3,7 @@
 * William O. Buschman (1956-1980), Csc, Ed.D., Oregon State University.
 * James T. Culbertson (1953-1977), Philosophy, Ph.D., Yale.
 * Robert H. Dourson (1967-1987), Csc, M.S. Cal Tech.
-* Kenneth F. Fuller (1960-xxxx), Statistics, Ph.D., Columbia University.
+* Kenneth F. Fuller (1960-?), Statistics, Ph.D., Columbia University.
 * Curtis F. Gerald (1964-1980), Csc, Ph.D., M.I.T.
 * Reino Hannula (1962-1981), Csc, M.S., UCLA.
 * Elmo A. Keller (1963-2000), Csc, Ph.D., Iowa State University.
@@ -12,21 +12,21 @@
 * Daniel F. Stubbs, (1963-1997), Csc, Ph.D., Rensselaer Polytechnic.
 * Sing-Chow Wu, (1969-1999), Statistics, Ph.D., Colorado State University.
 * Arthur Bethel, (1968-1970), Philosophy, M.A., U.C.S.B.
-* Neil W. Webre, (1969 -1993), Csc, A.M. Harvard University.
+* Neil W. Webre, (1969-1993), Csc, A.M. Harvard University.
 
 ##1970-1975 New Faculty in Csc/Statistics
 
 * Emile E. Attala, (1970-1997), Csc, Ph.D., U.C.S.B.
-* Bernard Evans, (1970-xxxx), Csc, Ph.D., Purdue University.
+* Bernard Evans, (1970-?), Csc, Ph.D., Purdue University.
 * John Y. S. Hsu, (1970-2002), Csc, Ph.D., U.C. Berkeley.
 * John M. Rogers, (1970), Statistics, Ph.D., V.P.I.
 * James P. Bohle, (1971-1973), Csc, M.S., University of Oregon.
 * Charles J. Welty, (1971-1973), Csc, M.S., U.C. Berkeley.
 * Corine A. Bickley, (1972-1974), Csc, M.S., Washington State University.
-* James C. Daly, (1972), Statistics, Ph.D., Oregon State University.
+* James C. Daly, (1972-?), Statistics, Ph.D., Oregon State University.
 * Sham S. Luthra, (1972-1999), Csc, Ph.D., University of Minnesota.
-* Robert G. Babb, (1974-xxxx), Csc, Ph.D., University of New Mexico.
-* Jay S. Bayne, (1973-xxxx), Csc, Ph.D., U.C.S.B.
+* Robert G. Babb, (1974-?), Csc, Ph.D., University of New Mexico.
+* Jay S. Bayne, (1973-?), Csc, Ph.D., U.C.S.B.
 * James Beug, (1973-2004), Csc, Ph.D., Ohio State University.
 * Joseph Grimes, (1973), Csc, Ph.D., Iowa State University.
 * Roy B. Hollstien, (1973-1987), Csc, Ph.D., University of Michigan.
@@ -34,8 +34,8 @@
 ##1976-1980 New Faculty in Csc/Statistics
 
 
-* Jay L. Devore, (1978), Statistics, Ph.D., Stanford University.
-* Robert K. Smidt, (1978), Statistics, Ph.D., University of Wyoming.
+* Jay L. Devore, (1978-?), Statistics, Ph.D., Stanford University.
+* Robert K. Smidt, (1978-?), Statistics, Ph.D., University of Wyoming.
 * Patrick O. Wheatley, (1970-1998), Csc, Ph.D., University of Houston,
 transfer from Mathematics.
 
@@ -47,12 +47,12 @@ transfer from Mathematics.
 Director of Computer Center.
 * Thomas Foley, (1979-1983), Csc, Ph.D., Arizona State University.
 * Roxy Peck, (1979), Statistics, Ph.D., University of California Riverside.
-* Joseph Sharp, (1980-xxxx), Csc, Ph.D., U.C. Berkeley.
+* Joseph Sharp, (1980-?), Csc, Ph.D., U.C. Berkeley.
 * Charles H. Dana, (1982-2001), Csc, Ph.D., UCSB.
 * Zane C. Motteler, (1982-1993), Csc, Ph.D., Stanford University.
-* Cornel K. Pokorny, (1983), Csc, Ph.D., Texas Tech. University.
-* Kent Smith, (1981), Statistics, Ph.D., UC Riveside.
-* Linda Stanbery, (1983), Statistics, M.S., California State University
+* Cornel K. Pokorny, (1983-2009?), Csc, Ph.D., Texas Tech. University.
+* Kent Smith, (1981-?), Statistics, Ph.D., UC Riveside.
+* Linda Stanbery, (1983-?), Statistics, M.S., California State University
 Northridge.
 
 
@@ -163,7 +163,7 @@ U. C. Irvine.
 * Kevin O'Gorman, Ph.D., UC Santa Barbara
 * Nancy J. Parham (?-2009), M.S., CSU San Bernardino
 * Devon Parham (2005-2007)
-* Ngan Phan (2006-2007) 
+* Ngan Phan (2006-2007)
 * Mel Phillips (1998-2007), Ph.D., Oklahoma
 * John Pietch (2004-2005)
 * ? Pond (2004)

@@ -114,10 +114,10 @@ U. C. Irvine.
 
 ##2011- New Faculty in Csc and Software Engineering (SE)
 
-
 * Foaad Khosmood, (2011-), Ph.D., UC Santa Cruz
-* Zachary N. J. Peterson, (2013-), Ph.D., Johns Hopkins
-
+* Zachary N. J. Peterson, (2013-), Ph.D., Johns Hopkins University
+* Shinjiro Sueda, (2014-), Ph.D., University of British Columbia
+* Davide Falessi, (2014-), Ph.D., University of Rome Tor Vergata
 
 ##Lecturers
 
@@ -194,15 +194,15 @@ U. C. Irvine.
 
 
 * Lynda A. Alamo, office staff.
+* Cindy Bitto (2007-2012), Administrative Analyst.
 * Susanne Brownlee, Administrative Analyst.
 * Jana Favalova, office staff.
-* Haley Landis, office staff.
-* Ellen M. Stier, Administrative Analyst.
+* Leanne Fiorentino (2013-), Department Coordinator.
 * Diane H. Goldman, office staff.
+* Haley Landis, office staff.
+* Ellen M. Stier (-2007), Administrative Analyst.
 * Janice Zoradi, office staff.
-* Cindy Bitto, Administrative Analyst.
-* Christy Zolla, Department Coordinator.
-
+* Christy Zolla (-2013), Department Coordinator.
 
 ###CSL Staff
 

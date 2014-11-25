@@ -13,6 +13,6 @@ happy.
 * furloughs!
 * "mega-" classes
 
-## New Dean, Provost, President.
+## New Dean(s), Provost, President.
 
 

@@ -112,14 +112,16 @@ U. C. Irvine.
 * John Bellardo, (2007-), Ph.D., UC San Diego
 * Chris Lupo, (2008-), Ph.D., UC Davis
 
-##2011- New Faculty in Csc and Software Engineering (SE)
+##2011- New Faculty in Computer Science (CSC) and Software Engineering (SE)
 
 * Foaad Khosmood, (2011-), Ph.D., UC Santa Cruz
 * Zachary N. J. Peterson, (2013-), Ph.D., Johns Hopkins University
 * Shinjiro Sueda, (2014-), Ph.D., University of British Columbia
 * Davide Falessi, (2014-), Ph.D., University of Rome Tor Vergata
+* Lubomir Stanchev, (2015-), Ph.D., University of Waterloo
+* Bruce DeBruhl, (2015-), Ph.D., Carnegie Mellon University
 
-##Lecturers
+##Non Tenure Track Faculty and Visitors
 
 * Hisham Assal, (2012-), Ph.D., UCLA
 * Brett Armstrong (2013-), M.S., Cal Poly
@@ -145,7 +147,7 @@ U. C. Irvine.
 * Andy Guyader
 * Paul Hatalsky (2007-), M.S., Cal Poly
 * Kari Haworth (2011-2014), M.S., Stanford
-* Timothy Hawkins
+* Timothy Hawkins (-2015)
 * Stephanie Hunting
 * Nush Huvannisian
 * Mark Hutchenreuther (1997-2012), M.S., CSU Northridge
@@ -155,6 +157,7 @@ U. C. Irvine.
 * ? Lovelace
 * Charles Lytle
 * Kurt Mammen (2002-), M.S., Cal Poly
+* Shivakumar Mathapathi (2015)
 * Michele McAustin
 * John Mellor
 * Beth Meyer
@@ -163,9 +166,11 @@ U. C. Irvine.
 * Kevin O'Gorman, Ph.D., UC Santa Barbara
 * Nancy J. Parham (?-2009), M.S., CSU San Bernardino
 * Devon Parham (2005-2007)
+* David Parkinson (2015- ), M.S., Stanford University
 * Ngan Phan (2006-2007)
 * Mel Phillips (1998-2007), Ph.D., Oklahoma
 * John Pietch (2004-2005)
+* John Planck (2015-)
 * ? Pond (2004)
 * Greg Porter (2009)
 * Lorraine Rellick (2003)
@@ -195,11 +200,12 @@ U. C. Irvine.
 
 * Lynda A. Alamo, office staff.
 * Cindy Bitto (2007-2012), Administrative Analyst.
-* Susanne Brownlee, Administrative Analyst.
+* Susanne Brownlee (2013-2014), Administrative Analyst.
 * Jana Favalova, office staff.
 * Leanne Fiorentino (2013-), Department Coordinator.
 * Diane H. Goldman, office staff.
 * Haley Landis, office staff.
+* Ryan Lau (2014-), Department Coordinator.
 * Ellen M. Stier (-2007), Administrative Analyst.
 * Janice Zoradi, office staff.
 * Christy Zolla (-2013), Department Coordinator.

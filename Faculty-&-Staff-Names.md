@@ -139,6 +139,7 @@ U. C. Irvine.
 * Bryan Estrada
 * Lori Fisher
 * Christina Forney
+* Allan Fowler (2015), Ph.D., University of Auckland
 * Richard Fryer
 * ? Fox
 * Paul Goldberg

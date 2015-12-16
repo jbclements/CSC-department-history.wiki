@@ -135,8 +135,10 @@ U. C. Irvine.
 * John Campbell
 * Fred Clegg
 * John Dalbey (1980-), Ph.D., UC Berkeley
+* Sussan Einakian (2015-),
 * Donald E. Erickson
 * Bryan Estrada
+* Sandrine Fischer-White (2013-2015)
 * Lori Fisher
 * Christina Forney
 * Allan Fowler (2015), Ph.D., University of Auckland
@@ -162,6 +164,7 @@ U. C. Irvine.
 * Michele McAustin
 * John Mellor
 * Beth Meyer
+* Theresa Migler-VonDollen (2015-), Ph.D., Oregon State
 * Kimberly Nico (2003-2004), M.S., UC Davis
 * Graham O'Daniel
 * Kevin O'Gorman, Ph.D., UC Santa Barbara
@@ -180,8 +183,10 @@ U. C. Irvine.
 * Pasha Rostov
 * Ken Rothmuller (2006-2007)
 * Arthur Rowland (?-2003)
+* Nicholas Sakellariou (2015)
 * Carol Scheftic
 * Bob Schuermann
+* Uwe Schultz (2015)
 * Randy Scovil (2006-), M.S. Cal Poly
 * Lauri Silvestri (2003-2005)
 * Judy Tantivongsathaporn (2003-2004)
@@ -224,6 +229,6 @@ U. C. Irvine.
 * Byron Smith (2000-2012), Systems Administrator.
 * Jerry Derby
 * Tom Cubanski
-* Brian Hagen
-* Alan Pence (2011- ), Operating Systems Analyst.
+* Brian Hagen (-2015), Operating Systems Analyst.
+* Alan Pence (2011-2015), Operating Systems Analyst.
 * Greg Porter (2007-2010), Operating Systems Analyst / Systems Administrator.

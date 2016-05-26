@@ -116,7 +116,7 @@ U. C. Irvine.
 
 * Foaad Khosmood, (2011-), Ph.D., UC Santa Cruz
 * Zachary N. J. Peterson, (2013-), Ph.D., Johns Hopkins University
-* Shinjiro Sueda, (2014-), Ph.D., University of British Columbia
+* Shinjiro Sueda, (2014-2016), Ph.D., University of British Columbia
 * Davide Falessi, (2014-), Ph.D., University of Rome Tor Vergata
 * Lubomir Stanchev, (2015-), Ph.D., University of Waterloo
 * Bruce DeBruhl, (2015-), Ph.D., Carnegie Mellon University

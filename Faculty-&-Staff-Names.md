@@ -76,7 +76,7 @@ Northridge
 ##1991-1995 New Faculty in Csc
 
 
-* Gene Fisher, (1991-), Csc, Ph.D., UC Irvine.
+* Gene Fisher, (1991-2015), Csc, Ph.D., UC Irvine.
 * Lewis Hitchner, (1991-2007), Csc, Ph.D., University of Utah.
 * Mei-ling Liu, (1994-), Csc, Ph.D., UCSB.
 * Chris Scheiman, (1994-2000), Csc, Ph.D., UCSB.

@@ -43,8 +43,7 @@ transfer from Mathematics
 ##1981-1985 New Faculty in Csc/Statistics
 
 
-* Ray E. Boche, (1969-1999), Csc, Ph.D., Texas Tech University, former
-Director of Computer Center
+* Ray E. Boche, (1969-1999), Csc, Ph.D., Texas Tech University, former Director of Computer Center
 * Thomas Foley, (1979-1983), Csc, Ph.D., Arizona State University
 * Roxy Peck, (1979), Statistics, Ph.D., University of California Riverside
 * Joseph Sharp, (1980-?), Csc, Ph.D., U.C. Berkeley
@@ -52,8 +51,7 @@ Director of Computer Center
 * Zane C. Motteler, (1982-1993), Csc, Ph.D., Stanford University
 * Cornel K. Pokorny, (1983-2009?), Csc, Ph.D., Texas Tech. University
 * Kent Smith, (1981-?), Statistics, Ph.D., UC Riveside
-* Linda Stanbery, (1983-?), Statistics, M.S., California State University
-Northridge
+* Linda Stanbery, (1983-?), Statistics, M.S., California State University Northridge
 
 
 ##1984-1990 New Faculty in Csc
@@ -78,7 +76,7 @@ Northridge
 
 * Gene Fisher, (1991-2015), Csc, Ph.D., UC Irvine.
 * Lewis Hitchner, (1991-2007), Csc, Ph.D., University of Utah.
-* Mei-ling Liu, (1994-), Csc, Ph.D., UCSB.
+* Mei-ling Liu, (1994-2010?), Csc, Ph.D., UCSB.
 * Chris Scheiman, (1994-2000), Csc, Ph.D., UCSB.
 * Emilia E. Villareal, (1994-2003?), Csc, Ph.D., University of Texas.
 
@@ -90,13 +88,11 @@ Northridge
 * Erika Rogers, (1998-2004), Ph.D. Georgia Institute of Technology.
 * Franz J. Kurfess, (2000-), Ph.D. Technical University of Munich.
 * Phil Nico, (2000-), Ph.D., U.C. Davis.
-* Hasmik Gharibyan, (2000-), Ph.D., Yerevan State University, Armenia,
-USSR.
+* Hasmik Gharibyan, (2000-), Ph.D., Yerevan State University, Armenia, USSR.
 * Hugh Smith, (2000-), Ph.D., Michigan State University.
-* Clark Turner, (2000-), J.D., University of Maine School of Law; Ph.D.,
-U. C. Irvine.
+* Clark Turner, (2000-), J.D., University of Maine School of Law; Ph.D., U. C. Irvine.
 
-##2003-2011 New Faculty in Csc
+##2003-2011 New Faculty in CSC
 
 
 * Diana Franklin, (2002-2007), Ph.D., UC Davis
@@ -112,7 +108,7 @@ U. C. Irvine.
 * John Bellardo, (2007-), Ph.D., UC San Diego
 * Chris Lupo, (2008-), Ph.D., UC Davis
 
-##2011- New Faculty in Computer Science (CSC) and Software Engineering (SE)
+##2011- New Faculty in Computer Science and Software Engineering (CSSE)
 
 * Foaad Khosmood, (2011-), Ph.D., UC Santa Cruz
 * Zachary N. J. Peterson, (2013-), Ph.D., Johns Hopkins University
@@ -120,6 +116,7 @@ U. C. Irvine.
 * Davide Falessi, (2014-), Ph.D., University of Rome Tor Vergata
 * Lubomir Stanchev, (2015-), Ph.D., University of Waterloo
 * Bruce DeBruhl, (2015-), Ph.D., Carnegie Mellon University
+* Maria Pantoja, (2016-), Ph.D., Santa Clara University
 
 ##Non Tenure Track Faculty and Visitors
 
@@ -135,7 +132,7 @@ U. C. Irvine.
 * John Campbell
 * Fred Clegg
 * John Dalbey (1980-), Ph.D., UC Berkeley
-* Sussan Einakian (2015-),
+* Sussan Einakian (2015-)
 * Donald E. Erickson
 * Bryan Estrada
 * Sandrine Fischer-White (2013-2015)
@@ -144,6 +141,7 @@ U. C. Irvine.
 * Allan Fowler (2015), Ph.D., University of Auckland
 * Richard Fryer
 * ? Fox
+* Muhammad Ghanbari (2016-), Ph.D., University of Alabama Huntsville
 * Paul Goldberg
 * Adam Gray
 * ? Gridley

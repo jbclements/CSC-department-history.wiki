@@ -98,7 +98,7 @@ transfer from Mathematics
 * Diana Franklin, (2002-2007), Ph.D., UC Davis
 * Michael Haungs, (2002-), Ph.D., UC Davis
 * Aaron Keen, (2002-), Ph.D., UC Davis
-* John Seng, (2003-), Ph.D., UC Davis
+* John Seng, (2003-), Ph.D., UC San Diego
 * Zoe Wood, (2003-), Ph.D., Caltech
 * John Clements, (2005-), Ph.D., Northeastern University
 * David Janzen, (2006-), Ph.D., University of Kansas
@@ -146,6 +146,7 @@ transfer from Mathematics
 * Adam Gray
 * ? Gridley
 * Andy Guyader
+* Greg Hamerly (Summer 2002), Ph.D., UC San Diego
 * Paul Hatalsky (2007-), M.S., Cal Poly
 * Kari Haworth (2011-2014), M.S., Stanford
 * Timothy Hawkins (-2015)

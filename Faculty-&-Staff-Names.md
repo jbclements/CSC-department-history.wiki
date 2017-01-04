@@ -120,6 +120,8 @@ transfer from Mathematics
 
 ##Non Tenure Track Faculty and Visitors
 
+* Fred Abler, (2013-)
+* Bushra Anjum, (2016-)
 * Hisham Assal, (2012-), Ph.D., UCLA
 * Brett Armstrong (2013-), M.S., Cal Poly
 * Eric Augustine (2013-), M.S., Cal Poly
@@ -150,6 +152,7 @@ transfer from Mathematics
 * Paul Hatalsky (2007-), M.S., Cal Poly
 * Kari Haworth (2011-2014), M.S., Stanford
 * Timothy Hawkins (-2015)
+* Brad Hollister (2016-), Ph.D., UC Santa Cruz
 * Stephanie Hunting
 * Nush Huvannisian
 * Mark Hutchenreuther (1997-2012), M.S., CSU Northridge
@@ -157,9 +160,11 @@ transfer from Mathematics
 * Carol Le
 * Al Lipper
 * ? Lovelace
+* Tony Lenz (2015-)
 * Charles Lytle
 * Kurt Mammen (2002-), M.S., Cal Poly
 * Shivakumar Mathapathi (2015)
+* David A. Maluf (2016), Ph.D., McGill University
 * Michele McAustin
 * John Mellor
 * Beth Meyer
@@ -182,12 +187,13 @@ transfer from Mathematics
 * Pasha Rostov
 * Ken Rothmuller (2006-2007)
 * Arthur Rowland (?-2003)
-* Nicholas Sakellariou (2015)
+* Nicholas Sakellariou (2015-)
 * Carol Scheftic
 * Bob Schuermann
 * Uwe Schultz (2015)
 * Randy Scovil (2006-), M.S. Cal Poly
 * Lauri Silvestri (2003-2005)
+* Raghuram Sudhaakar (2016), SUNY Buffalo
 * Judy Tantivongsathaporn (2003-2004)
 * John Tucker (2005-2006)
 * Kurt Voelker (2006-), M.S., Cal Poly

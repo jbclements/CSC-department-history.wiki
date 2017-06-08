@@ -108,6 +108,7 @@ transfer from Mathematics
 * John Bellardo, (2007-), Ph.D., UC San Diego
 * Chris Lupo, (2008-), Ph.D., UC Davis
 
+
 ##2011- New Faculty in Computer Science and Software Engineering (CSSE)
 
 * Foaad Khosmood, (2011-), Ph.D., UC Santa Cruz
@@ -117,6 +118,9 @@ transfer from Mathematics
 * Lubomir Stanchev, (2015-), Ph.D., University of Waterloo
 * Bruce DeBruhl, (2015-), Ph.D., Carnegie Mellon University
 * Maria Pantoja, (2016-), Ph.D., Santa Clara University
+* Motahareh "Sara" Bahrami Zanjani, (2017-), Ph.D., Wichita State University
+* Christian Eckhardt, (2018-), Ph.D., Vienna University of Technology
+* Bruno Carreiro da Silva, (2018-), Ph.D., Federal University of Bahia, Brazil
 
 ##Non Tenure Track Faculty and Visitors
 
@@ -134,6 +138,7 @@ transfer from Mathematics
 * John Campbell
 * Fred Clegg
 * John Dalbey (1980-), Ph.D., UC Berkeley
+* Ian Dunn (2016-), M.S., Cal Poly
 * Sussan Einakian (2015-)
 * Donald E. Erickson
 * Bryan Estrada
@@ -143,7 +148,7 @@ transfer from Mathematics
 * Allan Fowler (2015), Ph.D., University of Auckland
 * Richard Fryer
 * ? Fox
-* Muhammad Ghanbari (2016-), Ph.D., University of Alabama Huntsville
+* Muhammad Ghanbari (2016-2017), Ph.D., University of Alabama Huntsville
 * Paul Goldberg
 * Adam Gray
 * ? Gridley
@@ -209,21 +214,22 @@ transfer from Mathematics
 ##Csc Department Staff
 
 
-* Lynda A. Alamo, office staff.
-* Cindy Bitto (2007-2012), Administrative Analyst.
-* Susanne Brownlee (2013-2014), Administrative Analyst.
+* Lynda A. Alamo, office staff
+* Cindy Bitto (2007-2012), Administrative Analyst
+* Susanne Brownlee (2013-2014), Administrative Analyst
 * Jana Favalova, office staff.
-* Leanne Fiorentino (2013-), Department Coordinator.
-* Diane H. Goldman, office staff.
-* Haley Landis, office staff.
-* Ryan Lau (2014-), Department Coordinator.
-* Ellen M. Stier (-2007), Administrative Analyst.
-* Janice Zoradi, office staff.
-* Christy Zolla (-2013), Department Coordinator.
+* Leanne Fiorentino (2013-), Department Coordinator
+* Diane H. Goldman, office staff
+* Haley Landis, office staff
+* Ryan Lau (2014-2017), Financial Analyst
+* Teresa Medrano (2017-), Financial Analyst
+* Ellen M. Stier (-2007), Administrative Analyst
+* Janice Zoradi, office staff
+* Christy Zolla (-2013), Department Coordinator
 
 ###CSL Staff
 
-
+* Ted Akdag, (2016-), Operating Systems Analyst
 * Ralph Nicovich, (1978-1983), CSL Manager.
 * Donald E. Erickson, (1987-2000), CSL Manager.
 * Alan Bell
@@ -231,9 +237,10 @@ transfer from Mathematics
 * Haley Landis
 * Neal Pollack
 * Gerhard Vanderloop
-* Byron Smith (2000-2012), Systems Administrator.
+* Byron Smith, (2000-2012), Systems Administrator.
 * Jerry Derby
 * Tom Cubanski
-* Brian Hagen (-2015), Operating Systems Analyst.
-* Alan Pence (2011-2015), Operating Systems Analyst.
-* Greg Porter (2007-2010), Operating Systems Analyst / Systems Administrator.
+* Brian Hagen, (-2015), Operating Systems Analyst.
+* Alan Pence, (2011-2015), Operating Systems Analyst.
+* Greg Porter, (2007-2010), Operating Systems Analyst / Systems Administrator.
+* Diana Wilson, (2016-), Operating Systems Analyst

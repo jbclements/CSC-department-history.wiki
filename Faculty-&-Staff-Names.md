@@ -45,8 +45,8 @@
 * Ray E. Boche, (1969-1999), Csc, Ph.D., Texas Tech University (former Director of Computer Center)
 * Thomas Foley, (1979-1983), Csc, Ph.D., Arizona State University
 * Roxy Peck, (1979), Statistics, Ph.D., UC Riverside
-* Joseph Sharp, (1980-?), Csc, Ph.D., U.C. Berkeley
-* Charles H. Dana, (1982-2001), Csc, Ph.D., UCSB
+* Joseph Sharp, (1980-?), Csc, Ph.D., UC Berkeley
+* Charles H. Dana, (1982-2001), Csc, Ph.D., UC Santa Barbara
 * Zane C. Motteler, (1982-1993), Csc, Ph.D., Stanford University
 * Cornel K. Pokorny, (1983-2009?), Csc, Ph.D., Texas Tech. University
 * Kent Smith, (1981-?), Statistics, Ph.D., UC Riveside
@@ -118,6 +118,8 @@
 * Motahareh "Sara" Bahrami Zanjani, (2017-), Ph.D., Wichita State University
 * Christian Eckhardt, (2018-), Ph.D., Vienna University of Technology, Austria
 * Bruno Carreiro da Silva, (2018-), Ph.D., Federal University of Bahia, Brazil
+* Jonathan Ventura, (2018- ), Ph.D., UC Santa Barbara
+* Theresa Migler-VonDollen (2018-), Ph.D., Oregon State University
 
 ##Non Tenure Track Faculty and Visitors
 
@@ -170,7 +172,7 @@
 * Michele McAustin
 * John Mellor
 * Beth Meyer
-* Theresa Migler-VonDollen (2015-), Ph.D., Oregon State
+* Theresa Migler-VonDollen (2015-2018), Ph.D., Oregon State
 * Kimberly Nico (2003-2004), M.S., UC Davis
 * Graham O'Daniel
 * Kevin O'Gorman, Ph.D., UC Santa Barbara

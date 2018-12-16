@@ -143,9 +143,10 @@
 * Sandrine Fischer-White (2013-2015)
 * Lori Fisher
 * Christina Forney
-* Allan Fowler (2015), Ph.D., University of Auckland
+* Allan Fowler (2015), Ph.D., University of Auckland, New Zealand
 * Richard Fryer
-* Chris Fox (2004, 2018-), M.S., Cal Poly
+* J. Kris Fox (2004, 2018-), M.S., Cal Poly
+* Bill Foote (2018-), M.S., UC Berkeley
 * Muhammad Ghanbari (2016-2017), Ph.D., University of Alabama Huntsville
 * Paul Goldberg
 * Nick Gonella (2018-)
@@ -157,10 +158,12 @@
 * Kari Haworth (2011-2014), M.S., Stanford
 * Timothy Hawkins (-2015)
 * Brad Hollister (2016-2018), Ph.D., UC Santa Cruz
+* Irene Humer (2018-), Ph.D., University of Vienna, Austria
 * Stephanie Hunting
 * Nush Huvannisian
 * Mark Hutchenreuther (1997-2012), M.S., CSU Northridge
 * ? Jaffar
+* Daniel Kauffman (2017-), M.S., Cal Poly
 * Toshihiro Kuboi (2019-), M.S., Cal Poly
 * Carol Le
 * Al Lipper
@@ -201,7 +204,9 @@
 * Christopher Siu (2017-)
 * Raghuram Sudhaakar (2016), Ph.D., SUNY Buffalo
 * Judy Tantivongsathaporn (2003-2004)
+* George Taylor (2016?-), ?
 * John Tucker (2005-2006)
+* Michael Van De Vanter (1979-1983, 2018-), Ph.D., UC Berkeley
 * Kurt Voelker (2006-), M.S., Cal Poly
 * Michael Wagner (2006)
 * ? Wang

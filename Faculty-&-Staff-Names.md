@@ -67,7 +67,7 @@
 * James Etheredge, (1988-1991), Ph.D., Southwestern Louisiana
 * S. Ron Oliver, (1988-1997), Ph.D., Colorado State University
 * Roger Camp (1984-1993), Csc, Ph.D., Iowa State University (Transfer from Electrical Engineering)
-* W. Chris Buckalew, (1990-), Ph.D., University of Texas
+* W. Chris Buckalew, (1990-2018), Ph.D., University of Texas
 
 
 ##1991-1995 New Faculty in Csc
@@ -77,7 +77,7 @@
 * Lewis Hitchner, (1991-2007), Csc, Ph.D., University of Utah
 * Mei-ling Liu, (1994-2010?), Csc, Ph.D., UCSB
 * Chris Scheiman, (1994-2000), Csc, Ph.D., UCSB
-* Emilia E. Villareal, (1994-2003?), Csc, Ph.D., University of Texas
+* Emilia E. "Millie" Buckalew (Villareal), (1994-2018), Csc, Ph.D., University of Texas
 
 
 ##1996-2002 New Faculty in Csc
@@ -132,7 +132,6 @@
 * George Bekey
 * Jeff Bergamini (2004-2007), M.S., Cal Poly
 * Eric Buchholz (2003-2004), M.S., Cal Poly
-* Millie Buckalew
 * Dennis Butler
 * John Campbell
 * Fred Clegg
@@ -146,9 +145,10 @@
 * Christina Forney
 * Allan Fowler (2015), Ph.D., University of Auckland
 * Richard Fryer
-* ? Fox
+* Chris Fox (2004, 2018-), M.S., Cal Poly
 * Muhammad Ghanbari (2016-2017), Ph.D., University of Alabama Huntsville
 * Paul Goldberg
+* Nick Gonella (2018-)
 * Adam Gray
 * ? Gridley
 * Andy Guyader
@@ -156,11 +156,12 @@
 * Paul Hatalsky (2007-), M.S., Cal Poly
 * Kari Haworth (2011-2014), M.S., Stanford
 * Timothy Hawkins (-2015)
-* Brad Hollister (2016-), Ph.D., UC Santa Cruz
+* Brad Hollister (2016-2018), Ph.D., UC Santa Cruz
 * Stephanie Hunting
 * Nush Huvannisian
 * Mark Hutchenreuther (1997-2012), M.S., CSU Northridge
 * ? Jaffar
+* Toshihiro Kuboi (2019-), M.S., Cal Poly
 * Carol Le
 * Al Lipper
 * ? Lovelace
@@ -197,7 +198,8 @@
 * Uwe Schultz (2015)
 * Randy Scovil (2006-), M.S. Cal Poly
 * Lauri Silvestri (2003-2005)
-* Raghuram Sudhaakar (2016), SUNY Buffalo
+* Christopher Siu (2017-)
+* Raghuram Sudhaakar (2016), Ph.D., SUNY Buffalo
 * Judy Tantivongsathaporn (2003-2004)
 * John Tucker (2005-2006)
 * Kurt Voelker (2006-), M.S., Cal Poly

@@ -28,7 +28,7 @@
 * Robert G. Babb, (1974-?), Csc, Ph.D., University of New Mexico
 * Jay S. Bayne, (1973-?), Csc, Ph.D., UCSB
 * James Beug, (1973-2004), Csc, Ph.D., Ohio State University
-* Joseph Grimes, (1973), Csc, Ph.D., Iowa State University
+* Joseph Grimes, (1973-2018), Csc, Ph.D., Iowa State University
 * Roy B. Hollstien, (1973-1987), Csc, Ph.D., University of Michigan
 
 ##1976-1980 New Faculty in Csc/Statistics

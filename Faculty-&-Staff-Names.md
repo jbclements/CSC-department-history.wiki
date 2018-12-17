@@ -77,7 +77,7 @@
 * Lewis Hitchner, (1991-2007), Csc, Ph.D., University of Utah
 * Mei-ling Liu, (1994-2010?), Csc, Ph.D., UCSB
 * Chris Scheiman, (1994-2000), Csc, Ph.D., UCSB
-* Emilia E. "Millie" Buckalew (Villareal), (1994-2018), Csc, Ph.D., University of Texas
+* Emilia E. "Millie" Buckalew (Villarreal), (1994-2018), Csc, Ph.D., University of Texas
 
 
 ##1996-2002 New Faculty in Csc

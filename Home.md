@@ -21,7 +21,7 @@ to provide technological leadership to the university community.
 * [[1977–1983: Attala|1977 1983 Attala]]
 * [[1983–1986: Webre|1983 1986 Webre]]
 * [[1987–1990: Camp|1987 1990 Camp]]
-* [[1990–1993: Pat Wheatley|1990 1993 Wheatley]]
+* [[1990–1993: Patrick Wheatley|1990 1993 Wheatley]]
 * [[1993–2000: Jim Beug|1993 2000 Beug]]
 * [[2000–2001: Sigurd Meldal|2000 2001 Meldal]]
 * [[2001–2005: Tim Kearns|2001 2005 Kearns]]

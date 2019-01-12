@@ -1,3 +1,5 @@
+2006-2016 Department Chair: Ignatios Vakalis
+============================================
 
 In 2006, we conducted a search for an external department head. We saw
 quite a number of candidates, but one of them was head and shoulders

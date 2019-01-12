@@ -58,5 +58,5 @@ your students, the faculty who preceded you, and our profession.
 
 ## Table of Contents
 
-* [[1969--1972 Gerald|Chair Gerald]]
+* [[1969--1972: Curtis Gerald|1969 1972 Gerald]]
 

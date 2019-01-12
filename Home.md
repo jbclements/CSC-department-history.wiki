@@ -4,7 +4,7 @@ This content comes from a lengthy text written by Dr. Elmo Keller. The hope is t
 
 Also, In lieu of a Table of Contents, please just click on the "Pages" link, above.
 
-##Mission Statement
+## Mission Statement
 
 The Computer Science Department educates students in the discipline
 of computer science and teaches them to apply their education to solve
@@ -14,7 +14,7 @@ development that allows them to remain current in their fields and
 to provide technological leadership to the university community.
 
 
-##Foreword
+## Foreword
 
 The history of the Cal Poly Computer Science Department starts with
 large mainframes and card input, goes to timesharing and Unix, to 
@@ -55,4 +55,8 @@ eye go back in time with them and put yourself in their places. Try
 to understand their opportunities, their challenges. We hope you enjoy
 reading this small history and gain an even greater appreciation of
 your students, the faculty who preceded you, and our profession.
+
+## Table of Contents
+
+* [abc] def
 

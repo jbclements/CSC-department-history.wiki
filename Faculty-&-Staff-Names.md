@@ -1,4 +1,3 @@
-##1969: Faculty in the New Department
 
 * William O. Buschman (1956-1980), Csc, Ed.D., Oregon State University
 * James T. Culbertson (1953-1977), Philosophy, Ph.D., Yale
@@ -13,9 +12,6 @@
 * Sing-Chow Wu, (1969-1999), Statistics, Ph.D., Colorado State University
 * Arthur Bethel, (1968-1970), Philosophy, M.A., UCSB
 * Neil W. Webre, (1969-1993), Csc, A.M. Harvard University
-
-##1970-1975 New Faculty in Csc/Statistics
-
 * Emile E. Attala, (1970-1997), Csc, Ph.D., UCSB
 * Bernard Evans, (1970-?), Csc, Ph.D., Purdue University
 * John Y. S. Hsu, (1970-2002), Csc, Ph.D., UC Berkeley
@@ -30,18 +26,9 @@
 * James Beug, (1973-2004), Csc, Ph.D., Ohio State University
 * Joseph Grimes, (1973-2018), Csc, Ph.D., Iowa State University
 * Roy B. Hollstien, (1973-1987), Csc, Ph.D., University of Michigan
-
-##1976-1980 New Faculty in Csc/Statistics
-
-
 * Jay L. Devore, (1978-?), Statistics, Ph.D., Stanford University
 * Robert K. Smidt, (1978-?), Statistics, Ph.D., University of Wyoming
 * Patrick O. Wheatley, (1970-1998), Csc, Ph.D., University of Houston (transfer from Mathematics)
-
-
-##1981-1985 New Faculty in Csc/Statistics
-
-
 * Ray E. Boche, (1969-1999), Csc, Ph.D., Texas Tech University (former Director of Computer Center)
 * Thomas Foley, (1979-1983), Csc, Ph.D., Arizona State University
 * Roxy Peck, (1979), Statistics, Ph.D., UC Riverside
@@ -51,11 +38,6 @@
 * Cornel K. Pokorny, (1983-2009?), Csc, Ph.D., Texas Tech. University
 * Kent Smith, (1981-?), Statistics, Ph.D., UC Riveside
 * Linda Stanbery, (1983-?), Statistics, M.S., California State University Northridge
-
-
-##1984-1990 New Faculty in Csc
-
-
 * Leonard D. Myers, (1984-2009?), Csc, Ph.D., University of Kansas
 * Laurian M. Chirica, (1984-2009?), Ph.D., UCLA
 * Timothy J. Kearns, (1985-), Csc, Ph.D., University of Notre Dame
@@ -68,20 +50,11 @@
 * S. Ron Oliver, (1988-1997), Ph.D., Colorado State University
 * Roger Camp (1984-1993), Csc, Ph.D., Iowa State University (Transfer from Electrical Engineering)
 * W. Chris Buckalew, (1990-2018), Ph.D., University of Texas
-
-
-##1991-1995 New Faculty in Csc
-
-
 * Gene Fisher, (1991-2015), Csc, Ph.D., UC Irvine
 * Lewis Hitchner, (1991-2007), Csc, Ph.D., University of Utah
 * Mei-ling Liu, (1994-2010?), Csc, Ph.D., UCSB
 * Chris Scheiman, (1994-2000), Csc, Ph.D., UCSB
 * Emilia E. "Millie" Buckalew (Villarreal), (1994-2018), Csc, Ph.D., University of Texas
-
-
-##1996-2002 New Faculty in Csc
-
 * Sigurd Meldal, (1997-2001), Dr. Scient., University of Oslo, Norway
 * Erika Rogers, (1998-2004), Ph.D. Georgia Institute of Technology
 * Franz J. Kurfess, (2000-), Ph.D. Technical University of Munich, Germany
@@ -89,9 +62,6 @@
 * Hasmik Gharibyan, (2000-), Ph.D., Yerevan State University, Armenia, USSR
 * Hugh Smith, (2000-), Ph.D., Michigan State University
 * Clark Turner, (2000-), J.D., University of Maine School of Law; Ph.D., UC Irvine
-
-##2003-2011 New Faculty in CSC
-
 * Diana Franklin, (2002-2007), Ph.D., UC Davis
 * Michael Haungs, (2002-), Ph.D., UC Davis
 * Aaron Keen, (2002-), Ph.D., UC Davis
@@ -104,10 +74,6 @@
 * Chris Clark, (2007-2012), Ph.D., Stanford University
 * John Bellardo, (2007-), Ph.D., UC San Diego
 * Chris Lupo, (2008-), Ph.D., UC Davis
-
-
-##2011- New Faculty in Computer Science and Software Engineering (CSSE)
-
 * Foaad Khosmood, (2011-), Ph.D., UC Santa Cruz
 * Zachary N. J. Peterson, (2013-), Ph.D., Johns Hopkins University
 * Shinjiro Sueda, (2014-2016), Ph.D., University of British Columbia, Canada
@@ -121,7 +87,7 @@
 * Jonathan Ventura, (2018- ), Ph.D., UC Santa Barbara
 * Theresa Migler-VonDollen (2018-), Ph.D., Oregon State University
 
-##Non Tenure Track Faculty and Visitors
+## Non-Tenure-Track Faculty and Visitors
 
 * Fred Abler, (2013-)
 * Bushra Anjum, (2016-)

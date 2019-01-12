@@ -13,9 +13,7 @@ businessman, to professor, to writer and publisher, Reino Nikolai
 Hannula, impacted the lives of many of us in the department. We dedicate
 this chapter to his memory.
 
-[
-
-Editor’s Note: When I first came to Cal Poly, I had office 212 in the
+[Editor’s Note, Elmo Keller: When I first came to Cal Poly, I had office 212 in the
 mathematics building. Directly across the hallway was the office of
 Reino Hannula. We had philosophical discussions about almost every topic
 imaginable. Reino loved to take an issue and then analyze both sides.

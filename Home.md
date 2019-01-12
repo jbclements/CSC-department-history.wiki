@@ -2,8 +2,6 @@ Welcome to the CSC-department-history wiki!
 
 This content comes from a lengthy text written by Dr. Elmo Keller. The hope is that we'll continue to edit and extend it. For now, please regard all of this as temporary and wrong :).
 
-Also, In lieu of a Table of Contents, please just click on the "Pages" link, above.
-
 ## Mission Statement
 
 The Computer Science Department educates students in the discipline
@@ -12,6 +10,28 @@ practical problems in a socially responsible way. Pursuant to the
 department's educational mission, faculty engage in research and professional
 development that allows them to remain current in their fields and
 to provide technological leadership to the university community.
+
+## Table of Chairs
+
+(Ha ha.)
+
+(sorry)
+
+* [[1969–1972: Curtis Gerald|1969 1972 Gerald]]
+* [[1972–1977: Daniel Stubbs|1972 1977 Department Head Daniel Stubbs]]
+* [[1977–1983: Attala|1977 1983 Attala]]
+* [[1983–1986: Webre|1983 1986 Webre]]
+* [[1987–1990: Camp|1987 1990 Camp]]
+* [[1990–1993: Pat Wheatley|1990 1993 Wheatley]]
+* [[1993–2000: Jim Beug|1993 2000 Beug]]
+* [[2000–2001: Sigurd Meldal|2000 2001 Meldal]]
+* [[2001–2005: Tim Kearns|2001 2005 Kearns]]
+* [[2005–2006: Mei-Ling Liu|2005 2006 Liu]]
+* [[2006–2016: Ignatios Vakalis|Chair Ignatios Vakalis]]
+* [[2016–2017: Franz Kurfess|Chair Franz Kurfess]]
+* [[2017–present: Chris Lupo|Chair Chris Lupo]]
+
+
 
 
 ## Foreword
@@ -55,21 +75,5 @@ eye go back in time with them and put yourself in their places. Try
 to understand their opportunities, their challenges. We hope you enjoy
 reading this small history and gain an even greater appreciation of
 your students, the faculty who preceded you, and our profession.
-
-## Table of Contents
-
-* [[1969–1972: Curtis Gerald|1969 1972 Gerald]]
-* [[1972–1977: Daniel Stubbs|1972 1977 Department Head Daniel Stubbs]]
-* [[1977–1983: Attala|1977 1983 Attala]]
-* [[1983–1986: Webre|1983 1986 Webre]]
-* [[1987–1990: Camp|1987 1990 Camp]]
-* [[1990–1993: Pat Wheatley|1990 1993 Wheatley]]
-* [[1993–2000: Jim Beug|1993 2000 Beug]]
-* [[2000–2001: Sigurd Meldal|2000 2001 Meldal]]
-* [[2001–2005: Tim Kearns|2001 2005 Kearns]]
-* [[2005–2006: Mei-Ling Liu|2005 2006 Liu]]
-* [[2006–2016: Ignatios Vakalis|Chair Ignatios Vakalis]]
-* [[2016–2017: Franz Kurfess|Chair Franz Kurfess]]
-* [[2017–present: Chris Lupo|Chair Chris Lupo]]
 
 

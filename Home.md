@@ -58,5 +58,5 @@ your students, the faculty who preceded you, and our profession.
 
 ## Table of Contents
 
-* [[abc|ghi]] def
+* [[1969--1972 Gerald|Chair Gerald]]
 

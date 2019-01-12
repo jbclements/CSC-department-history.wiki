@@ -1,0 +1,1 @@
+In 2016, Franz Kurfess graciously agreed to step in as interim Department Chair.

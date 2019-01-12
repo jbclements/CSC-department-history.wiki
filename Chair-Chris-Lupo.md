@@ -1,0 +1,1 @@
+In 2017, Chris Lupo was selected as the new Department Chair.

@@ -58,17 +58,17 @@ your students, the faculty who preceded you, and our profession.
 
 ## Table of Contents
 
-* [[1969—1972: Curtis Gerald|1969 1972 Gerald]]
-* [[1972—1977: Daniel Stubbs|1972 1977 Department Head Daniel Stubbs]]
-* [[1977—1983: Attala|1977 1983 Attala]]
-* [[1983—1986: Webre|1983 1986 Webre]]
-* [[1987—1990: Camp|1987 1990 Camp]]
-* [[1990—1993: Pat Wheatley|1990 1993 Wheatley]]
-* [[1993—2000: Jim Beug|1993 2000 Beug]]
-* [[2000—2001: Sigurd Meldal|2000 2001 Meldal]]
-* [[2001—2005: Tim Kearns|2001 2005 Kearns]]
-* [[2005—2006: Mei-Ling Liu|2005 2006 Liu]]
-* [[2006—2016: Ignatios Vakalis|Chair Ignatios Vakalis]]
+* [[1969–1972: Curtis Gerald|1969 1972 Gerald]]
+* [[1972–1977: Daniel Stubbs|1972 1977 Department Head Daniel Stubbs]]
+* [[1977–1983: Attala|1977 1983 Attala]]
+* [[1983–1986: Webre|1983 1986 Webre]]
+* [[1987–1990: Camp|1987 1990 Camp]]
+* [[1990–1993: Pat Wheatley|1990 1993 Wheatley]]
+* [[1993–2000: Jim Beug|1993 2000 Beug]]
+* [[2000–2001: Sigurd Meldal|2000 2001 Meldal]]
+* [[2001–2005: Tim Kearns|2001 2005 Kearns]]
+* [[2005–2006: Mei-Ling Liu|2005 2006 Liu]]
+* [[2006–2016: Ignatios Vakalis|Chair Ignatios Vakalis]]
 * [[2016–2017: Franz Kurfess|Chair Franz Kurfess]]
 * [[2017–present: Chris Lupo|Chair Chris Lupo]]
 

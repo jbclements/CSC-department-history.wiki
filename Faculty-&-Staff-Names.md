@@ -57,7 +57,7 @@
 * Emilia E. "Millie" Buckalew (Villarreal), (1994-2018), Csc, Ph.D., University of Texas
 * Sigurd Meldal, (1997-2001), Dr. Scient., University of Oslo, Norway
 * Erika Rogers, (1998-2004), Ph.D. Georgia Institute of Technology
-* Franz J. Kurfess, (2000-), Ph.D. Technical University of Munich, Germany
+* Franz J. Kurfess, (2000-), Dr. Rer. Nat. Informatik, Technical University of Munich, Germany
 * Phil Nico, (2000-), Ph.D., UC Davis
 * Hasmik Gharibyan, (2000-), Ph.D., Yerevan State University, Armenia, USSR
 * Hugh Smith, (2000-), Ph.D., Michigan State University

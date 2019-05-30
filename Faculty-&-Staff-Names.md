@@ -85,7 +85,7 @@
 * Christian Eckhardt, (2018-), Ph.D., Vienna University of Technology, Austria
 * Bruno Carreiro da Silva, (2018-), Ph.D., Federal University of Bahia, Brazil
 * Jonathan Ventura, (2018- ), Ph.D., UC Santa Barbara
-* Theresa Migler-VonDollen (2018-), Ph.D., Oregon State University
+* Theresa Migler-VonDollen, (2018-), Ph.D., Oregon State University
 
 ## Non-Tenure-Track Faculty and Visitors
 

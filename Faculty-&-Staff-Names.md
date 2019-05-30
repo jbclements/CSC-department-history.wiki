@@ -1,11 +1,11 @@
 
-* William O. Buschman (1956-1980), Csc, Ed.D., Oregon State University
-* James T. Culbertson (1953-1977), Philosophy, Ph.D., Yale
-* Robert H. Dourson (1967-1987), Csc, M.S. Cal Tech
-* Kenneth F. Fuller (1960-?), Statistics, Ph.D., Columbia University
-* Curtis F. Gerald (1964-1980), Csc, Ph.D., MIT
-* Reino Hannula (1962-1981), Csc, M.S., UCLA
-* Elmo A. Keller (1963-2000), Csc, Ph.D., Iowa State University
+* William O. Buschman, (1956-1980), Csc, Ed.D., Oregon State University
+* James T. Culbertson, (1953-1977), Philosophy, Ph.D., Yale
+* Robert H. Dourson, (1967-1987), Csc, M.S., Cal Tech
+* Kenneth F. Fuller, (1960-?), Statistics, Ph.D., Columbia University
+* Curtis F. Gerald, (1964-1980), Csc, Ph.D., MIT
+* Reino Hannula, (1962-1981), Csc, M.S., UCLA
+* Elmo A. Keller, (1963-2000), Csc, Ph.D., Iowa State University
 * Y. Leon Maksoudian, (1963-1994), Statistics, Ph.D., U. of Minnesota
 * John Groves, (1968), Statistics, Ph.D., Kansas State University
 * Daniel F. Stubbs, (1963-1997), Csc, Ph.D., Rensselaer Polytechnic

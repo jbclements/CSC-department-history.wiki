@@ -48,7 +48,7 @@
 * Lois Brady, (1988-2004), Ph.D., University of Wisconsin
 * James Etheredge, (1988-1991), Ph.D., Southwestern Louisiana
 * S. Ron Oliver, (1988-1997), Ph.D., Colorado State University
-* Roger Camp (1984-1993), Csc, Ph.D., Iowa State University (Transfer from Electrical Engineering)
+* Roger Camp, (1984-1993), Csc, Ph.D., Iowa State University (Transfer from Electrical Engineering)
 * W. Chris Buckalew, (1990-2018), Ph.D., University of Texas
 * Gene Fisher, (1991-2015), Csc, Ph.D., UC Irvine
 * Lewis Hitchner, (1991-2007), Csc, Ph.D., University of Utah

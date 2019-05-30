@@ -11,7 +11,7 @@
 * Daniel F. Stubbs, (1963-1997), Csc, Ph.D., Rensselaer Polytechnic
 * Sing-Chow Wu, (1969-1999), Statistics, Ph.D., Colorado State University
 * Arthur Bethel, (1968-1970), Philosophy, M.A., UCSB
-* Neil W. Webre, (1969-1993), Csc, A.M. Harvard University
+* Neil W. Webre, (1969-1993), Csc, A.M., Harvard University
 * Emile E. Attala, (1970-1997), Csc, Ph.D., UCSB
 * Bernard Evans, (1970-?), Csc, Ph.D., Purdue University
 * John Y. S. Hsu, (1970-2002), Csc, Ph.D., UC Berkeley
@@ -42,9 +42,9 @@
 * Laurian M. Chirica, (1984-2009?), Ph.D., UCLA
 * Timothy J. Kearns, (1985-), Csc, Ph.D., University of Notre Dame
 * Maureen C. Mellon, (1985-?), Csc, M.S., Drexel University
-* John B. Connely, (1970-2000), Csc, Ph.D, USC (Transfer from Education)
+* John B. Connely, (1970-2000), Csc, Ph.D., USC (Transfer from Education)
 * Daniel Stearns, (1986-2010?), Csc, M.S., California Polytechnic State University
-* Clinton A. Staley, (1988-), Csc, Ph.D, UCSB
+* Clinton A. Staley, (1988-), Csc, Ph.D., UCSB
 * Lois Brady, (1988-2004), Ph.D., University of Wisconsin
 * James Etheredge, (1988-1991), Ph.D., Southwestern Louisiana
 * S. Ron Oliver, (1988-1997), Ph.D., Colorado State University
@@ -56,7 +56,7 @@
 * Chris Scheiman, (1994-2000), Csc, Ph.D., UCSB
 * Emilia E. "Millie" Buckalew (Villarreal), (1994-2018), Csc, Ph.D., University of Texas
 * Sigurd Meldal, (1997-2001), Dr. Scient., University of Oslo, Norway
-* Erika Rogers, (1998-2004), Ph.D. Georgia Institute of Technology
+* Erika Rogers, (1998-2004), Ph.D., Georgia Institute of Technology
 * Franz J. Kurfess, (2000-), Dr. Rer. Nat. Informatik, Technical University of Munich, Germany
 * Phil Nico, (2000-), Ph.D., UC Davis
 * Hasmik Gharibyan, (2000-), Ph.D., Yerevan State University, Armenia, USSR
@@ -70,7 +70,7 @@
 * John Clements, (2005-), Ph.D., Northeastern University
 * David Janzen, (2006-), Ph.D., University of Kansas
 * Ignatios Vakalis, (2006-), Ph.D., Western Michigan University
-* Alex Dekhtyar, (2007-), Ph.D, University of Maryland, College Park
+* Alex Dekhtyar, (2007-), Ph.D., University of Maryland, College Park
 * Chris Clark, (2007-2012), Ph.D., Stanford University
 * John Bellardo, (2007-), Ph.D., UC San Diego
 * Chris Lupo, (2008-), Ph.D., UC Davis

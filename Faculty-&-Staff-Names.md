@@ -86,6 +86,9 @@
 * Bruno Carreiro da Silva, (2018-), Ph.D., Federal University of Bahia, Brazil
 * Jonathan Ventura, (2018-), Ph.D., UC Santa Barbara
 * Theresa Migler-VonDollen, (2018-), Ph.D., Oregon State University
+* Phoenix Fang, (2019-), Ph.D., University of Nebraska—Lincoln
+* Paul Anderson, (2019-), Ph.D., Wright State University
+
 
 ## Non-Tenure-Track Faculty and Visitors
 
@@ -112,10 +115,11 @@
 * Allan Fowler (2015), Ph.D., University of Auckland, New Zealand
 * Richard Fryer
 * J. Kris Fox (2004, 2018-), M.S., Cal Poly
-* Bill Foote (2018-), M.S., UC Berkeley
+* Bill Foote (2018-2019), M.S., UC Berkeley
+* Sara Ford (2019-)
 * Muhammad Ghanbari (2016-2017), Ph.D., University of Alabama Huntsville
 * Paul Goldberg
-* Nick Gonella (2018-)
+* Nick Gonella (2018-2019)
 * Adam Gray
 * ? Gridley
 * Andy Guyader
@@ -134,7 +138,7 @@
 * Carol Le
 * Al Lipper
 * ? Lovelace
-* Tony Lenz (2015-)
+* Tony Lenz (2015-2018)
 * Charles Lytle
 * Kurt Mammen (2002-), M.S., Cal Poly
 * Shivakumar Mathapathi (2015)
@@ -142,13 +146,14 @@
 * Michele McAustin
 * John Mellor
 * Beth Meyer
+* Kirsten Mork (2019-)
 * Theresa Migler-VonDollen (2015-2018), Ph.D., Oregon State
 * Kimberly Nico (2003-2004), M.S., UC Davis
 * Graham O'Daniel
 * Kevin O'Gorman, Ph.D., UC Santa Barbara
 * Nancy J. Parham (?-2009), M.S., CSU San Bernardino
 * Devon Parham (2005-2007)
-* David Parkinson (2015- ), M.S., Stanford University
+* David Parkinson (2015-), M.S., Stanford University
 * Ngan Phan (2006-2007)
 * Mel Phillips (1998-2007), Ph.D., Oklahoma
 * John Pietch (2004-2005)

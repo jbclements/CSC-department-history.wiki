@@ -35,15 +35,15 @@
 * Joseph Sharp, (1980-?), Csc, Ph.D., UC Berkeley
 * Charles H. Dana, (1982-2001), Csc, Ph.D., UC Santa Barbara
 * Zane C. Motteler, (1982-1993), Csc, Ph.D., Stanford University
-* Cornel K. Pokorny, (1983-2009?), Csc, Ph.D., Texas Tech. University
+* Cornel K. Pokorny, (1983-2008), Csc, Ph.D., Texas Tech. University
 * Kent Smith, (1981-?), Statistics, Ph.D., UC Riveside
 * Linda Stanbery, (1983-?), Statistics, M.S., California State University Northridge
-* Leonard D. Myers, (1984-2009?), Csc, Ph.D., University of Kansas
-* Laurian M. Chirica, (1984-2009?), Ph.D., UCLA
+* Leonard D. Myers, (1984-2007?), Csc, Ph.D., University of Kansas
+* Laurian M. Chirica, (1984-2007?), Ph.D., UCLA
 * Timothy J. Kearns, (1985-), Csc, Ph.D., University of Notre Dame
 * Maureen C. Mellon, (1985-?), Csc, M.S., Drexel University
 * John B. Connely, (1970-2000), Csc, Ph.D., USC (Transfer from Education)
-* Daniel Stearns, (1986-2010?), Csc, M.S., California Polytechnic State University
+* Daniel Stearns, (1986-2007?), Csc, M.S., California Polytechnic State University
 * Clinton A. Staley, (1988-), Csc, Ph.D., UCSB
 * Lois Brady, (1988-2004), Ph.D., University of Wisconsin
 * James Etheredge, (1988-1991), Ph.D., Southwestern Louisiana
@@ -54,7 +54,7 @@
 * Lewis Hitchner, (1991-2007), Csc, Ph.D., University of Utah
 * Mei-ling Liu, (1994-2010?), Csc, Ph.D., UCSB
 * Chris Scheiman, (1994-2000), Csc, Ph.D., UCSB
-* Emilia E. "Millie" Buckalew (Villarreal), (1994-2018), Csc, Ph.D., University of Texas
+* Emilia E. "Millie" Buckalew (Villarreal), (1994-2000?), Csc, Ph.D., University of Texas
 * Sigurd Meldal, (1997-2001), Dr. Scient., University of Oslo, Norway
 * Erika Rogers, (1998-2004), Ph.D., Georgia Institute of Technology
 * Franz J. Kurfess, (2000-), Dr. Rer. Nat. Informatik, Technical University of Munich, Germany
@@ -180,6 +180,7 @@
 * John Tucker (2005-2006)
 * Michael Van De Vanter (1979-1983, 2018-), Ph.D., UC Berkeley
 * Kurt Voelker (2006-), M.S., Cal Poly
+* Emilia E. "Millie" Buckalew (Villarreal), (2009,2017-2018), Csc, Ph.D., University of Texas
 * Michael Wagner (2006)
 * ? Wang
 * Robert Webb (2007-2009)

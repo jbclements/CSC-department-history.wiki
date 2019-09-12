@@ -82,8 +82,8 @@
 * Bruce DeBruhl, (2015-), Ph.D., Carnegie Mellon University
 * Maria Pantoja, (2016-), Ph.D., Santa Clara University
 * Motahareh "Sara" Bahrami Zanjani, (2017-), Ph.D., Wichita State University
-* Christian Eckhardt, (2018-), Ph.D., Vienna University of Technology, Austria
-* Bruno Carreiro da Silva, (2018-), Ph.D., Federal University of Bahia, Brazil
+* Christian Eckhardt, (2017-), Ph.D., Vienna University of Technology, Austria
+* Bruno Carreiro da Silva, (2017-), Ph.D., Federal University of Bahia, Brazil
 * Jonathan Ventura, (2018-), Ph.D., UC Santa Barbara
 * Theresa Migler-VonDollen, (2018-), Ph.D., Oregon State University
 * Phoenix Fang, (2019-), Ph.D., University of Nebraska—Lincoln

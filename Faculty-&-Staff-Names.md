@@ -7,7 +7,7 @@
 * Reino Hannula, (1962-1981), Csc, M.S., UCLA
 * Elmo A. Keller, (1963-2000), Csc, Ph.D., Iowa State University
 * Y. Leon Maksoudian, (1963-1994), Statistics, Ph.D., U. of Minnesota
-* John Groves, (1968), Statistics, Ph.D., Kansas State University
+* John Groves, (1968?), Statistics, Ph.D., Kansas State University
 * Daniel F. Stubbs, (1963-1997), Csc, Ph.D., Rensselaer Polytechnic
 * Sing-Chow Wu, (1969-1999), Statistics, Ph.D., Colorado State University
 * Arthur Bethel, (1968-1970), Philosophy, M.A., UCSB
@@ -15,7 +15,7 @@
 * Emile E. Attala, (1970-1997), Csc, Ph.D., UCSB
 * Bernard Evans, (1970-?), Csc, Ph.D., Purdue University
 * John Y. S. Hsu, (1970-2002), Csc, Ph.D., UC Berkeley
-* John M. Rogers, (1970), Statistics, Ph.D., Virginia Tech
+* John M. Rogers, (1970?), Statistics, Ph.D., Virginia Tech
 * James P. Bohle, (1971-1973), Csc, M.S., University of Oregon
 * Charles J. Welty, (1971-1973), Csc, M.S., UC Berkeley
 * Corine A. Bickley, (1972-1974), Csc, M.S., Washington State University
@@ -24,7 +24,7 @@
 * Robert G. Babb, (1974-?), Csc, Ph.D., University of New Mexico
 * Jay S. Bayne, (1973-?), Csc, Ph.D., UCSB
 * James Beug, (1973-2004), Csc, Ph.D., Ohio State University
-* Joseph Grimes, (1973-2018), Csc, Ph.D., Iowa State University
+* Joseph Grimes, (1973-2013), Csc, Ph.D., Iowa State University
 * Roy B. Hollstien, (1973-1987), Csc, Ph.D., University of Michigan
 * Jay L. Devore, (1978-?), Statistics, Ph.D., Stanford University
 * Robert K. Smidt, (1978-?), Statistics, Ph.D., University of Wyoming

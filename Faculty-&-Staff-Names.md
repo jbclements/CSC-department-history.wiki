@@ -6,7 +6,7 @@
 * Curtis F. Gerald, (1964-1980), Csc, Ph.D., MIT
 * Reino Hannula, (1962-1981), Csc, M.S., UCLA
 * Elmo A. Keller, (1963-2000), Csc, Ph.D., Iowa State University
-* Y. Leon Maksoudian, (1963-1994), Statistics, Ph.D., U. of Minnesota
+* Y. Leon Maksoudian, (1963-1999), Statistics, Ph.D., U. of Minnesota
 * John Groves, (1968?), Statistics, Ph.D., Kansas State University
 * Daniel F. Stubbs, (1963-1997), Csc, Ph.D., Rensselaer Polytechnic
 * Sing-Chow Wu, (1969-1999), Statistics, Ph.D., Colorado State University

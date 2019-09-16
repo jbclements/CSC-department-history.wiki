@@ -40,7 +40,7 @@
 * Linda Stanbery, (1983-?), Statistics, M.S., California State University Northridge
 * Leonard D. Myers, (1984-2007?), Csc, Ph.D., University of Kansas
 * Laurian M. Chirica, (1984-2007?), Ph.D., UCLA
-* Timothy J. Kearns, (1985-), Csc, Ph.D., University of Notre Dame
+* Timothy J. Kearns, (1985-1987, 1999-), Csc, Ph.D., University of Notre Dame
 * Maureen C. Mellon, (1985-?), Csc, M.S., Drexel University
 * John B. Connely, (1970-2000), Csc, Ph.D., USC (Transfer from Education)
 * Daniel Stearns, (1986-2007?), Csc, M.S., California Polytechnic State University

@@ -92,7 +92,7 @@
 
 ## Non-Tenure-Track Faculty and Visitors
 
-* Fred Abler, (2013-)
+* Fred Abler, (2015-)
 * Bushra Anjum, (2016-)
 * Hisham Assal, (2012-), Ph.D., UCLA
 * Brett Armstrong (2013-2015), M.S., Cal Poly
@@ -102,16 +102,16 @@
 * Jeff Bergamini (2004-2007), M.S., Cal Poly
 * Eric Buchholz (2003-2004), M.S., Cal Poly
 * Dennis Butler
-* John Campbell
+* John Campbell (2013-2015)
 * Fred Clegg
-* John Dalbey (1980-), Ph.D., UC Berkeley
+* John Dalbey (1980-2017), Ph.D., UC Berkeley
 * Ian Dunn (2016-), M.S., Cal Poly
 * Sussan Einakian (2015-)
 * Donald E. Erickson
 * Bryan Estrada
 * Sandrine Fischer-White (2013-2015)
 * Lori Fisher
-* Christina Forney
+* Christina Forney (2011)
 * Allan Fowler (2015), Ph.D., University of Auckland, New Zealand
 * Richard Fryer
 * J. Kris Fox (2004, 2018-), M.S., Cal Poly
@@ -126,7 +126,7 @@
 * Greg Hamerly (Summer 2002), Ph.D., UC San Diego
 * Paul Hatalsky (2007-), M.S., Cal Poly
 * Kari Haworth (2011-2014), M.S., Stanford
-* Timothy Hawkins (-2015)
+* Timothy Hawkins (2014-2015)
 * Brad Hollister (2016-2018), Ph.D., UC Santa Cruz
 * Irene Humer (2018-), Ph.D., University of Vienna, Austria
 * Stephanie Hunting
@@ -147,10 +147,10 @@
 * John Mellor
 * Beth Meyer
 * Kirsten Mork (2019-)
-* Theresa Migler-VonDollen (2015-2018), Ph.D., Oregon State
+* Theresa Migler-VonDollen (2015-2018), Ph.D., Oregon State (later a TT faculty member)
 * Kimberly Nico (2003-2004), M.S., UC Davis
 * Graham O'Daniel
-* Kevin O'Gorman, Ph.D., UC Santa Barbara
+* Kevin O'Gorman (?-2011), Ph.D., UC Santa Barbara
 * Nancy J. Parham (?-2009), M.S., CSU San Bernardino
 * Devon Parham (2005-2007)
 * David Parkinson (2015-), M.S., Stanford University
@@ -171,12 +171,12 @@
 * Carol Scheftic
 * Bob Schuermann
 * Uwe Schultz (2015)
-* Randy Scovil (2006-), M.S. Cal Poly
+* Randy Scovil (2006-2019), M.S. Cal Poly
 * Lauri Silvestri (2003-2005)
 * Christopher Siu (2017-)
 * Raghuram Sudhaakar (2016), Ph.D., SUNY Buffalo
 * Judy Tantivongsathaporn (2003-2004)
-* George Taylor (2016?-), ?
+* George Taylor (2017-2019)
 * John Tucker (2005-2006)
 * Michael Van De Vanter (1979-1983, 2018-), Ph.D., UC Berkeley
 * Kurt Voelker (2006-), M.S., Cal Poly

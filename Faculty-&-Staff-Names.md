@@ -138,7 +138,7 @@
 * Carol Le
 * Al Lipper
 * ? Lovelace
-* Tony Lenz (2015-2018)
+* Tony Lenz (2015-2018, 2019-)
 * Charles Lytle
 * Kurt Mammen (2002-), M.S., Cal Poly
 * Shivakumar Mathapathi (2015)

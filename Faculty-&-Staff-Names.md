@@ -63,8 +63,8 @@
 * Hugh Smith, (2000-), Ph.D., Michigan State University
 * Clark Turner, (2000-), J.D., University of Maine School of Law; Ph.D., UC Irvine
 * Diana Franklin, (2002-2007), Ph.D., UC Davis
-* Michael Haungs, (2002-), Ph.D., UC Davis
 * Aaron Keen, (2002-), Ph.D., UC Davis
+* Michael Haungs, (2003-), Ph.D., UC Davis
 * John Seng, (2003-), Ph.D., UC San Diego
 * Zoe Wood, (2003-), Ph.D., Caltech
 * John Clements, (2005-), Ph.D., Northeastern University

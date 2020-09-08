@@ -194,8 +194,7 @@
 * Linda Zhou
 
 
-##Csc Department Staff
-
+## CSC Department Staff
 
 * Lynda A. Alamo, office staff
 * Cindy Bitto (2007-2012), Administrative Analyst
@@ -210,9 +209,9 @@
 * Janice Zoradi, office staff
 * Christy Zolla (-2013), Department Coordinator
 
-###CSL Staff
+### CSL Staff
 
-* Ted Akdag, (2016-), Operating Systems Analyst
+* Tedd Akdag, (2016-), Operating Systems Analyst
 * Ralph Nicovich, (1978-1983), CSL Manager.
 * Donald E. Erickson, (1987-2000), CSL Manager.
 * Alan Bell

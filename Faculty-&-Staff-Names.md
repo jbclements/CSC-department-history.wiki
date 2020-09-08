@@ -52,7 +52,7 @@
 * W. Chris Buckalew, (1990-2018), Ph.D., University of Texas
 * Gene Fisher, (1991-2015), Csc, Ph.D., UC Irvine
 * Lewis Hitchner, (1991-2007), Csc, Ph.D., University of Utah
-* Mei-ling Liu, (1994-2010?), Csc, Ph.D., UCSB
+* Mei-ling Liu, (1994-2010,2012), Csc, Ph.D., UCSB
 * Chris Scheiman, (1994-2000), Csc, Ph.D., UCSB
 * Emilia E. "Millie" Buckalew (Villarreal), (1994-2000?), Csc, Ph.D., University of Texas
 * Sigurd Meldal, (1997-2001), Dr. Scient., University of Oslo, Norway
@@ -77,7 +77,7 @@
 * Foaad Khosmood, (2011-), Ph.D., UC Santa Cruz
 * Zachary N. J. Peterson, (2013-), Ph.D., Johns Hopkins University
 * Shinjiro Sueda, (2014-2016), Ph.D., University of British Columbia, Canada
-* Davide Falessi, (2014-), Ph.D., University of Rome Tor Vergata, Italy
+* Davide Falessi, (2014-2020), Ph.D., University of Rome Tor Vergata, Italy
 * Lubomir Stanchev, (2015-), Ph.D., University of Waterloo, Canada
 * Bruce DeBruhl, (2015-), Ph.D., Carnegie Mellon University
 * Maria Pantoja, (2016-), Ph.D., Santa Clara University
@@ -88,6 +88,10 @@
 * Theresa Migler-VonDollen, (2018-), Ph.D., Oregon State University
 * Dongfeng "Phoenix" Fang, (2019-), Ph.D., University of Nebraska Lincoln
 * Paul Anderson, (2019-), Ph.D., Wright State University
+* Ayaan Kazerouni, (2020-), Ph.D., Virginia Tech
+* Nasir Eisty, (2020-), Ph.D., University of Alabama
+* Stephen Beard, (2020-), Ph.D., Princeton University
+* Joydeep Mukherjee, (2020-), Ph.D.,
 
 
 ## Non-Tenure-Track Faculty and Visitors

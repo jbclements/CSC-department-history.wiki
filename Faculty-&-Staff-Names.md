@@ -12,37 +12,37 @@
 * Sing-Chow Wu, (1969-1999), Statistics, Ph.D., Colorado State University
 * Arthur Bethel, (1968-1970), Philosophy, M.A., UCSB
 * Neil W. Webre, (1969-1993), Csc, A.M., Harvard University
+* Ray E. Boche, (1969-1999), Csc, Ph.D., Texas Tech University (former Director of Computer Center)
+* Patrick O. Wheatley, (1970-1998), Csc, Ph.D., University of Houston (transfer from Mathematics)
 * Emile E. Attala, (1970-1997), Csc, Ph.D., UCSB
 * Bernard Evans, (1970-?), Csc, Ph.D., Purdue University
 * John Y. S. Hsu, (1970-2002), Csc, Ph.D., UC Berkeley
 * John M. Rogers, (1970?), Statistics, Ph.D., Virginia Tech
+* John B. Connely, (1970-2000), Csc, Ph.D., USC (Transfer from Education)
 * James P. Bohle, (1971-1973), Csc, M.S., University of Oregon
 * Charles J. Welty, (1971-1973), Csc, M.S., UC Berkeley
 * Corine A. Bickley, (1972-1974), Csc, M.S., Washington State University
 * James C. Daly, (1972-?), Statistics, Ph.D., Oregon State University
 * Sham S. Luthra, (1972-1999), Csc, Ph.D., University of Minnesota
-* Robert G. Babb, (1974-?), Csc, Ph.D., University of New Mexico
 * Jay S. Bayne, (1973-?), Csc, Ph.D., UCSB
 * James Beug, (1973-2004), Csc, Ph.D., Ohio State University
 * Joseph Grimes, (1973-2013,2020-), Csc, Ph.D., Iowa State University
 * Roy B. Hollstien, (1973-1987), Csc, Ph.D., University of Michigan
+* Robert G. Babb, (1974-?), Csc, Ph.D., University of New Mexico
 * Jay L. Devore, (1978-?), Statistics, Ph.D., Stanford University
 * Robert K. Smidt, (1978-?), Statistics, Ph.D., University of Wyoming
-* Patrick O. Wheatley, (1970-1998), Csc, Ph.D., University of Houston (transfer from Mathematics)
-* Ray E. Boche, (1969-1999), Csc, Ph.D., Texas Tech University (former Director of Computer Center)
 * Thomas Foley, (1979-1983), Csc, Ph.D., Arizona State University
 * Roxy Peck, (1979), Statistics, Ph.D., UC Riverside
 * Joseph Sharp, (1980-?), Csc, Ph.D., UC Berkeley
+* Kent Smith, (1981-?), Statistics, Ph.D., UC Riveside
 * Charles H. Dana, (1982-2016), Csc, Ph.D., UC Santa Barbara
 * Zane C. Motteler, (1982-1993), Csc, Ph.D., Stanford University
 * Cornel K. Pokorny, (1983-2008), Csc, Ph.D., Texas Tech. University
-* Kent Smith, (1981-?), Statistics, Ph.D., UC Riveside
 * Linda Stanbery, (1983-?), Statistics, M.S., California State University Northridge
 * Leonard D. Myers, (1984-2007?), Csc, Ph.D., University of Kansas
 * Laurian M. Chirica, (1984-2007?), Ph.D., UCLA
 * Timothy J. Kearns, (1985-1987, 1999-), Csc, Ph.D., University of Notre Dame
 * Maureen C. Mellon, (1985-?), Csc, M.S., Drexel University
-* John B. Connely, (1970-2000), Csc, Ph.D., USC (Transfer from Education)
 * Daniel Stearns, (1986-2007?), Csc, M.S., California Polytechnic State University
 * Clinton A. Staley, (1988-), Csc, Ph.D., UCSB
 * Lois Brady, (1988-2004), Ph.D., University of Wisconsin

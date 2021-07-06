@@ -91,8 +91,10 @@
 * Ayaan Kazerouni, (2020-), Ph.D., Virginia Tech
 * Nasir Eisty, (2020-), Ph.D., University of Alabama
 * Stephen Beard, (2020-), Ph.D., Princeton University
-* Joydeep Mukherjee, (2020-), Ph.D.,
-
+* Joydeep Mukherjee, (2020-), Ph.D., University of Calgary, Canada
+* April Grow, (2021-), Ph.D., UC Santa Cruz
+* Mugizi Rwebangira, (2021-), Ph.D., Carnegie Mellon University
+* Rodrigo Canaan, (2021-), Ph.D., New York University
 
 ## Non-Tenure-Track Faculty and Visitors
 
@@ -137,8 +139,9 @@
 * Nush Huvannisian
 * Mark Hutchenreuther (1997-2012), M.S., CSU Northridge
 * ? Jaffar
-* Daniel Kauffman (2017-), M.S., Cal Poly
-* Toshihiro Kuboi (2019-), M.S., Cal Poly
+* Brian Jones (2021-), M.S., Cal Poly
+* Daniel Kauffman (2017-2021), M.S., Cal Poly
+* Toshihiro Kuboi (2019-2021), M.S., Cal Poly
 * Carol Le
 * Al Lipper
 * ? Lovelace
@@ -152,6 +155,7 @@
 * Beth Meyer
 * Kirsten Mork (2019-)
 * Theresa Migler-VonDollen (2015-2018), Ph.D., Oregon State (later a TT faculty member)
+* Sumona Mukhopadhyay (2021-), Ph.D., University of Calgary
 * Kimberly Nico (2003-2004), M.S., UC Davis
 * Graham O'Daniel
 * Kevin O'Gorman (?-2011), Ph.D., UC Santa Barbara

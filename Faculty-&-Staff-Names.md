@@ -89,7 +89,7 @@
 * Dongfeng "Phoenix" Fang, (2019-), Ph.D., University of Nebraska Lincoln
 * Paul Anderson, (2019-), Ph.D., Wright State University
 * Ayaan Kazerouni, (2020-), Ph.D., Virginia Tech
-* Nasir Eisty, (2020-), Ph.D., University of Alabama
+* Nasir Eisty, (2020-2021), Ph.D., University of Alabama
 * Stephen Beard, (2020-), Ph.D., Princeton University
 * Joydeep Mukherjee, (2020-), Ph.D., University of Calgary, Canada
 * April Grow, (2021-), Ph.D., UC Santa Cruz

@@ -44,7 +44,7 @@
 * Timothy J. Kearns, (1985-1987, 1999-), Csc, Ph.D., University of Notre Dame
 * Maureen C. Mellon, (1985-?), Csc, M.S., Drexel University
 * Daniel Stearns, (1986-2007?), Csc, M.S., California Polytechnic State University
-* Clinton A. Staley, (1988-), Csc, Ph.D., UCSB
+* Clinton A. Staley, (1988-2021), Csc, Ph.D., UCSB
 * Lois Brady, (1988-2004), Ph.D., University of Wisconsin
 * James Etheredge, (1988-1991), Ph.D., Southwestern Louisiana
 * S. Ron Oliver, (1988-1997), Ph.D., Colorado State University
@@ -68,7 +68,7 @@
 * John Seng, (2003-), Ph.D., UC San Diego
 * Zoe Wood, (2003-), Ph.D., Caltech
 * John Clements, (2005-), Ph.D., Northeastern University
-* David Janzen, (2006-), Ph.D., University of Kansas
+* David Janzen, (2006-2021), Ph.D., University of Kansas
 * Ignatios Vakalis, (2006-), Ph.D., Western Michigan University
 * Alex Dekhtyar, (2007-), Ph.D., University of Maryland, College Park
 * Chris Clark, (2007-2012), Ph.D., Stanford University
@@ -141,19 +141,20 @@
 * ? Jaffar
 * Brian Jones (2021-), M.S., Cal Poly
 * Daniel Kauffman (2017-2021), M.S., Cal Poly
+* BJ Klingenberg (2020-), M.S., University of Arizona
 * Toshihiro Kuboi (2019-2021), M.S., Cal Poly
 * Carol Le
 * Al Lipper
 * ? Lovelace
 * Tony Lenz (2015-2018, 2019-)
 * Charles Lytle
-* Kurt Mammen (2002-), M.S., Cal Poly
+* Kurt Mammen (2002-2021), M.S., Cal Poly
 * Shivakumar Mathapathi (2015)
 * David A. Maluf (2016), Ph.D., McGill University
 * Michele McAustin
 * John Mellor
 * Beth Meyer
-* Kirsten Mork (2019-)
+* Kirsten Mork (2019-), M.S., Cal Poly
 * Theresa Migler-VonDollen (2015-2018), Ph.D., Oregon State (later a TT faculty member)
 * Sumona Mukhopadhyay (2021-), Ph.D., University of Calgary
 * Kimberly Nico (2003-2004), M.S., UC Davis
@@ -175,16 +176,16 @@
 * Pasha Rostov
 * Ken Rothmuller (2006-2007)
 * Arthur Rowland (?-2003)
-* Nicholas Sakellariou (2015-)
+* Nicholas Sakellariou (2015-), Ph.D., UC Berkeley
 * Carol Scheftic
 * Bob Schuermann
 * Uwe Schultz (2015)
 * Randy Scovil (2006-2019), M.S. Cal Poly
 * Lauri Silvestri (2003-2005)
-* Christopher Siu (2017-)
+* Christopher Siu (2017-), M.S. Cal Poły
 * Raghuram Sudhaakar (2016), Ph.D., SUNY Buffalo
 * Judy Tantivongsathaporn (2003-2004)
-* George Taylor (2017-2019)
+* George Taylor (2017-2019), Ph.D., UC Berkeley
 * John Tucker (2005-2006)
 * Michael Van De Vanter (1979-1983, 2018-), Ph.D., UC Berkeley
 * Kurt Voelker (2006-), M.S., Cal Poly

@@ -69,7 +69,7 @@
 * Zoe Wood, (2003-), Ph.D., Caltech
 * John Clements, (2005-), Ph.D., Northeastern University
 * David Janzen, (2006-2021), Ph.D., University of Kansas
-* Ignatios Vakalis, (2006-), Ph.D., Western Michigan University
+* Ignatios Vakalis, (2006-2021), Ph.D., Western Michigan University
 * Alex Dekhtyar, (2007-), Ph.D., University of Maryland, College Park
 * Chris Clark, (2007-2012), Ph.D., Stanford University
 * John Bellardo, (2007-), Ph.D., UC San Diego

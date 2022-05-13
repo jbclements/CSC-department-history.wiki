@@ -95,6 +95,10 @@
 * April Grow, (2021-), Ph.D., UC Santa Cruz
 * Mugizi Rwebangira, (2021-), Ph.D., Carnegie Mellon University
 * Rodrigo Canaan, (2021-), Ph.D., New York University
+* Javier Gonzalez Sanchez, (2022-), Ph.D., Arizona State University
+* Devkishen Sisodia (2022-), Ph.D., University of Oregon
+* Sumona Mukhopadhyay (2022-), Ph.D., University of Calgary
+* Jhon Alexander Bueno Vesga, (2022-), Ph.D., University of Missouri
 
 ## Non-Tenure-Track Faculty and Visitors
 
@@ -156,7 +160,7 @@
 * Beth Meyer
 * Kirsten Mork (2019-), M.S., Cal Poly
 * Theresa Migler-VonDollen (2015-2018), Ph.D., Oregon State (later a TT faculty member)
-* Sumona Mukhopadhyay (2021-), Ph.D., University of Calgary
+* Sumona Mukhopadhyay (2021-2022), Ph.D., University of Calgary (a TT faculty member from 2022)
 * Kimberly Nico (2003-2004), M.S., UC Davis
 * Graham O'Daniel
 * Kevin O'Gorman (?-2011), Ph.D., UC Santa Barbara

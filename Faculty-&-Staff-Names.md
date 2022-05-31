@@ -98,7 +98,6 @@
 * Javier Gonzalez Sanchez, (2022-), Ph.D., Arizona State University
 * Devkishen Sisodia (2022-), Ph.D., University of Oregon
 * Sumona Mukhopadhyay (2022-), Ph.D., University of Calgary
-* Jhon Alexander Bueno Vesga, (2022-), Ph.D., University of Missouri
 
 ## Non-Tenure-Track Faculty and Visitors
 

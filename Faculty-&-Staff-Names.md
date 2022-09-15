@@ -26,7 +26,7 @@
 * Sham S. Luthra, (1972-1999), Csc, Ph.D., University of Minnesota
 * Jay S. Bayne, (1973-?), Csc, Ph.D., UCSB
 * James Beug, (1973-2004), Csc, Ph.D., Ohio State University
-* Joseph Grimes, (1973-2013,2020-), Csc, Ph.D., Iowa State University
+* Joseph Grimes, (1973-2013,2020), Csc, Ph.D., Iowa State University
 * Roy B. Hollstien, (1973-1987), Csc, Ph.D., University of Michigan
 * Robert G. Babb, (1974-?), Csc, Ph.D., University of New Mexico
 * Jay L. Devore, (1978-?), Statistics, Ph.D., Stanford University
@@ -40,8 +40,8 @@
 * Cornel K. Pokorny, (1983-2008), Csc, Ph.D., Texas Tech. University
 * Linda Stanbery, (1983-?), Statistics, M.S., California State University Northridge
 * Leonard D. Myers, (1984-2007?), Csc, Ph.D., University of Kansas
-* Laurian M. Chirica, (1984-2007?), Ph.D., UCLA
-* Timothy J. Kearns, (1985-1987, 1999-), Csc, Ph.D., University of Notre Dame
+* Laurian M. Chirica, (1984-2007), Ph.D., UCLA
+* Timothy J. Kearns, (1985-1987, 1999-2005, 2011-), Csc, Ph.D., University of Notre Dame
 * Maureen C. Mellon, (1985-?), Csc, M.S., Drexel University
 * Daniel Stearns, (1986-2007?), Csc, M.S., California Polytechnic State University
 * Clinton A. Staley, (1988-2021), Csc, Ph.D., UCSB

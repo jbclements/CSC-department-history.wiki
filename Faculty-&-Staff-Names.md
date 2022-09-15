@@ -61,7 +61,7 @@
 * Phil Nico, (2000-), Ph.D., UC Davis
 * Hasmik Gharibyan, (2000-), Ph.D., Yerevan State University, Armenia, USSR
 * Hugh Smith, (2000-), Ph.D., Michigan State University
-* Clark Turner, (2000-), J.D., University of Maine School of Law; Ph.D., UC Irvine
+* Clark Turner, (2000-2022), J.D., University of Maine School of Law; Ph.D., UC Irvine
 * Diana Franklin, (2002-2007), Ph.D., UC Davis
 * Aaron Keen, (2002-), Ph.D., UC Davis
 * Michael Haungs, (2003-), Ph.D., UC Davis
@@ -101,8 +101,8 @@
 
 ## Non-Tenure-Track Faculty and Visitors
 
-* Fred Abler, (2015-)
-* Bushra Anjum, (2016-)
+* Fred Abler, (2015-2019)
+* Bushra Anjum, (2016-2017)
 * Hisham Assal, (2012-), Ph.D., UCLA
 * Brett Armstrong (2013-2015), M.S., Cal Poly
 * Eric Augustine (2013-2016), M.S., Cal Poly
@@ -114,7 +114,7 @@
 * John Campbell (2013-2015)
 * Fred Clegg
 * John Dalbey (1980-2017), Ph.D., UC Berkeley
-* Ian Dunn (2016-), M.S., Cal Poly
+* Ian Dunn (2016-2018), M.S., Cal Poly
 * Sussan Einakian (2015-)
 * Donald E. Erickson
 * Bryan Estrada
@@ -125,7 +125,7 @@
 * Richard Fryer
 * J. Kris Fox (2004, 2018-), M.S., Cal Poly
 * Bill Foote (2018-2019), M.S., UC Berkeley
-* Sara Ford (2019-)
+* Sara Ford (2019-2020)
 * Muhammad Ghanbari (2016-2017), Ph.D., University of Alabama Huntsville
 * Paul Goldberg
 * Nick Gonella (2018-2019)
@@ -169,17 +169,19 @@
 * Ngan Phan (2006-2007)
 * Mel Phillips (1998-2007), Ph.D., Oklahoma
 * John Pietch (2004-2005)
+* Ashlee Pieris (2022-)
 * John Planck (2015-)
 * ? Pond (2004)
 * Greg Porter (2009)
-* Jakob Reichl (2017-2018)
+* Jakob Reichl (2017-2018,2022)
 * Lorraine Rellick (2003)
+* Vanessa Rivera (2022-)
 * Robert Ross (2003-2009), Ph.D., UC Berkeley
 * Lonny Rollins (2003-2007)
 * Pasha Rostov
 * Ken Rothmuller (2006-2007)
 * Arthur Rowland (?-2003)
-* Nicholas Sakellariou (2015-), Ph.D., UC Berkeley
+* Nicholas Sakellariou (2015-2020), Ph.D., UC Berkeley
 * Carol Scheftic
 * Bob Schuermann
 * Uwe Schultz (2015)
@@ -190,7 +192,7 @@
 * Judy Tantivongsathaporn (2003-2004)
 * George Taylor (2017-2019), Ph.D., UC Berkeley
 * John Tucker (2005-2006)
-* Michael Van De Vanter (1979-1983, 2018-), Ph.D., UC Berkeley
+* Michael Van De Vanter (1979-1983, 2018-2021), Ph.D., UC Berkeley
 * Kurt Voelker (2006-), M.S., Cal Poly
 * Emilia E. "Millie" Buckalew (Villarreal), (2009,2017-2018), Csc, Ph.D., University of Texas
 * Michael Wagner (2006)
@@ -209,7 +211,7 @@
 * Susanne Brownlee (2013-2014), Administrative Analyst
 * Jana Favalova, office staff.
 * Leanne Fiorentino (2013-), Department Coordinator
-* Diane H. Goldman, office staff
+* Diane H. (Nott) Goldman (~1990-2010), office staff
 * Haley Landis, office staff
 * Ryan Lau (2014-2017), Financial Analyst
 * Teresa Medrano (2017-), Financial Analyst
@@ -219,7 +221,7 @@
 
 ### CSL Staff
 
-* Tedd Akdag, (2016-), Operating Systems Analyst
+* Tedd Akdag, (2016-2021), Operating Systems Analyst
 * Ralph Nicovich, (1978-1983), CSL Manager.
 * Donald E. Erickson, (1987-2000), CSL Manager.
 * Alan Bell
@@ -233,4 +235,4 @@
 * Brian Hagen, (-2015), Operating Systems Analyst.
 * Alan Pence, (2011-2015), Operating Systems Analyst.
 * Greg Porter, (2007-2010), Operating Systems Analyst / Systems Administrator.
-* Diana Wilson, (2016-), Operating Systems Analyst
+* Diana Wilson, (2016-2021), Operating Systems Analyst

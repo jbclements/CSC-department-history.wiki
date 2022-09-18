@@ -169,6 +169,7 @@
 * Ngan Phan (2006-2007)
 * Mel Phillips (1998-2007), Ph.D., Oklahoma
 * John Pietch (2004-2005)
+* Lucas Pierce (2022-)
 * Ashlee Pieris (2022-)
 * John Planck (2015-)
 * ? Pond (2004)

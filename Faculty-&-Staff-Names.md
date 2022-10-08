@@ -9,10 +9,11 @@
 * Y. Leon Maksoudian, (1963-1999), Statistics, Ph.D., U. of Minnesota
 * John Groves, (1968?), Statistics, Ph.D., Kansas State University
 * Daniel F. Stubbs, (1963-1997), Csc, Ph.D., Rensselaer Polytechnic
-* Sing-Chow Wu, (1969-1999), Statistics, Ph.D., Colorado State University
 * Arthur Bethel, (1968-1970), Philosophy, M.A., UCSB
-* Neil W. Webre, (1969-1993), Csc, A.M., Harvard University
 * Ray E. Boche, (1969-1999), Csc, Ph.D., Texas Tech University (former Director of Computer Center)
+* Mary Dolores Sweet, (1969-1970), Csc, Ph.D., University of Missouri (switched to Philosophy Department)
+* Neil W. Webre, (1969-1993), Csc, A.M., Harvard University
+* Sing-Chow Wu, (1969-1999), Statistics, Ph.D., Colorado State University
 * Patrick O. Wheatley, (1970-1998), Csc, Ph.D., University of Houston (transfer from Mathematics)
 * Emile E. Attala, (1970-1997), Csc, Ph.D., UCSB
 * Bernard Evans, (1970-?), Csc, Ph.D., Purdue University

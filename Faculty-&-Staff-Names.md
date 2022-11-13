@@ -200,7 +200,7 @@
 * Michael Wagner (2006)
 * ? Wang
 * Robert Webb (2007-2009)
-* Walter Whipple (2014-), Ph.D., University of Michigan
+* Walter Whipple (2014), Ph.D., University of Michigan
 * Julie Workman (2004-), M.S., Cal Poly
 * Winnie Yick
 * Linda Zhou

@@ -35,7 +35,7 @@
 * Thomas Foley, (1979-1983), Csc, Ph.D., Arizona State University
 * Roxy Peck, (1979), Statistics, Ph.D., UC Riverside
 * Joseph Sharp, (1980-?), Csc, Ph.D., UC Berkeley
-* Kent Smith, (1981-?), Statistics, Ph.D., UC Riveside
+* Kent Smith, (1981-?), Statistics, Ph.D., UC Riverside
 * Charles H. Dana, (1982-2016), Csc, Ph.D., UC Santa Barbara
 * Zane C. Motteler, (1982-1993), Csc, Ph.D., Stanford University
 * Cornel K. Pokorny, (1983-2008), Csc, Ph.D., Texas Tech. University

@@ -1,3 +1,20 @@
+HELLO! 
+
+This wiki is now archived. You should instead take a look at 
+
+https://calpoly-csse.github.io/CSC-department-history/
+
+... which is backed by 
+
+https://github.com/CalPoly-CSSE/CSC-department-history/
+
+I'm archiving this repository now.
+
+Cheers,
+
+John Clements
+
+
 Welcome to the CSC-department-history wiki!
 
 This content comes from a lengthy text written by Dr. Elmo Keller. The hope is that we'll continue to edit and extend it. For now, please regard all of this as temporary and wrong :).
